@@ -25,17 +25,11 @@ function NoticeBar() {
   const { data } = useSettings()
   const show = !data || data.notice_on !== 'false'
   const text = data?.notice ?? 'Season 2 starts June 2027'
+  if (!show || !text) return null
   return (
     <div className="bg-red text-white">
-      <Container className="relative flex min-h-10 items-center justify-center py-2 pr-24 sm:pr-28">
-        {show && text ? <p className="eyebrow text-center text-[11px] sm:text-[13px]">{text}</p> : <span />}
-        <Link
-          to="/admin"
-          className="absolute right-4 top-1/2 flex min-h-8 -translate-y-1/2 items-center gap-1.5 rounded-full bg-navy px-3 text-[11px] font-extrabold uppercase tracking-wider text-white no-underline hover:bg-navy-deep sm:right-8 lg:right-12"
-        >
-          <LockIcon />
-          Admin
-        </Link>
+      <Container className="flex min-h-10 items-center justify-center py-2">
+        {show && text ? <p className="eyebrow text-center text-[11px] sm:text-[13px]">{text}</p> : null}
       </Container>
     </div>
   )
@@ -143,9 +137,16 @@ function Footer() {
             })}
           </div>
         </div>
-        <div className="flex items-center gap-4 text-sm text-muted">
+        <div className="flex flex-wrap items-center gap-4 text-sm text-muted">
           <img src={asset('images/logo-full.png')} alt="" className="h-14 w-auto" />
           <span>GJ Lions Cricket Club</span>
+          <Link
+            to="/admin"
+            className="flex min-h-10 items-center gap-1.5 rounded-full border-[1.5px] border-line-2 px-4 text-xs font-extrabold uppercase tracking-wider text-cream no-underline hover:border-cream"
+          >
+            <LockIcon />
+            Admin
+          </Link>
         </div>
       </Container>
     </footer>

@@ -77,7 +77,7 @@ export default function Squad() {
                     </div>
                     <div className="flex flex-1 flex-col p-3 sm:p-4">
                       <div className="flex items-start justify-between gap-2">
-                        <HyperText autoStart={false} className="min-w-0 whitespace-normal text-[15px] font-extrabold leading-snug sm:text-lg">
+                        <HyperText className="min-w-0 whitespace-normal text-[15px] font-extrabold leading-snug sm:text-lg">
                           {p.name}
                         </HyperText>
                         <Badges p={p} />

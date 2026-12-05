@@ -1,5 +1,6 @@
 // Magic UI — Hyper Text (MIT, magicui.design), adapted for GJ Lions:
-// keeps the site font (no monospace), keeps the original letter case, also triggers on tap,
+// keeps the site font (no monospace), keeps the original letter case, plays once when it
+// scrolls into view (hover/tap replay is off unless animateOnHover is set),
 // reads as plain text to screen readers, and skips the scramble when reduced motion is on.
 import { useEffect, useRef, useState } from "react"
 import { useReducedMotion } from "motion/react"
@@ -30,7 +31,7 @@ export function HyperText({
   delay = 0,
   as: Component = "span",
   startOnView = true,
-  animateOnHover = true,
+  animateOnHover = false,
   characterSet = DEFAULT_CHARACTER_SET,
   autoStart = true,
 }: HyperTextProps) {
