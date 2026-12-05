@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { motion, useReducedMotion } from 'motion/react'
 import { TextAnimate } from '@/components/magicui/text-animate'
 import { cn, initials } from '@/lib/utils'
+import { CLAW_NAVY, CLAW_RED, CLAW_VIEWBOX } from './claw-paths'
 
 /** Big page headline: each line comes in word by word (Magic UI Text Animate, blur-in-up). */
 export function Headline({ lines, as = 'h1', className, delay = 0 }: { lines: string[]; as?: 'h1' | 'h2'; className?: string; delay?: number }) {
@@ -62,22 +63,21 @@ export function Avatar({ name, photo, className, textClass }: { name: string; ph
   )
 }
 
-/** The three skewed kit stripes from the H2 design */
+/** Claw strokes on the right edge of every page header (replaced the three straight kit stripes). */
 export function Stripes({ size = 'lg' }: { size?: 'lg' | 'sm' }) {
-  if (size === 'sm')
-    return (
-      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 w-[180px]">
-        <div className="stripe bg-red right-[110px] w-[30px]" />
-        <div className="stripe bg-navy right-[45px] w-[55px]" />
-        <div className="stripe bg-red right-[-15px] w-[24px]" />
-      </div>
-    )
   return (
-    <div aria-hidden="true" className="hero-stripes pointer-events-none absolute inset-y-0 right-0 w-[26vw] sm:w-[340px]">
-      <div className="stripe bg-red right-[62%] w-[14%] sm:right-[120px] sm:w-[70px]" />
-      <div className="stripe bg-navy right-[18%] w-[30%] sm:right-[30px] sm:w-[120px]" />
-      <div className="stripe bg-red right-[-6%] w-[12%] sm:right-[-70px] sm:w-[50px]" />
-    </div>
+    <svg
+      aria-hidden="true"
+      viewBox={CLAW_VIEWBOX}
+      preserveAspectRatio="xMaxYMax meet"
+      className={cn(
+        'pointer-events-none absolute bottom-0 right-0 h-full w-auto',
+        size === 'sm' ? 'max-w-[170px]' : 'max-w-[58%] sm:max-w-[48%]'
+      )}
+    >
+      <path d={CLAW_NAVY} fill="#132B45" />
+      <path d={CLAW_RED} fill="#C8202F" />
+    </svg>
   )
 }
 
