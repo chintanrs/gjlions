@@ -57,7 +57,7 @@ function Login({ recovery }: { recovery: boolean }) {
         <div className="flex flex-col gap-10 pb-16 pt-6 lg:flex-row lg:items-center lg:gap-14 lg:pt-12">
           <div className="max-w-[75%] flex-1">
             <p className="eyebrow text-red-dark">Club admin</p>
-            <Headline lines={['Locker', 'room.']} className="mt-3 text-[80px] sm:text-[120px]" />
+            <Headline lines={['Dressing', 'room.']} className="mt-3 text-[80px] sm:text-[120px]" />
           </div>
           <form onSubmit={submit} className="flex w-full max-w-[440px] flex-col gap-4 rounded-[20px] bg-navy p-6 text-cream sm:p-10">
             <h2 className="display text-[40px]">{recovery ? 'New password' : mode === 'forgot' ? 'Reset password' : 'Log in'}</h2>

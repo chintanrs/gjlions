@@ -48,7 +48,7 @@ export default function Home() {
         <Container className="pb-14 pt-4 sm:pb-20 sm:pt-10">
           <div className="max-w-[74%] sm:max-w-[80%]">
             <p className="eyebrow text-red-dark">Built on passion. United by cricket.</p>
-            <Headline lines={['One club.', 'One pride.', 'One game.']} className="mt-3 text-[64px] tracking-[-1px] sm:text-[112px] lg:text-[140px]" />
+            <Headline lines={['One club.', 'One pride.', 'One game.']} className="mt-3 text-[50px] tracking-[-0.5px] sm:text-[84px] lg:text-[108px]" />
             <p className="mt-6 text-[17px] font-extrabold uppercase tracking-[0.12em] sm:text-[19px]">GJ Lions Cricket Club · EST. 2026</p>
           </div>
         </Container>
