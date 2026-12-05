@@ -43,6 +43,12 @@ drop policy if exists "Admin can delete players" on public.players;
 create policy "Admin can delete players" on public.players
   for delete to authenticated using (true);
 
+-- Table access (newer Supabase projects don't grant this automatically;
+-- the row-level security rules above still decide what each role may do).
+grant usage on schema public to anon, authenticated;
+grant select on public.players to anon, authenticated;
+grant insert, update, delete on public.players to authenticated;
+
 -- 3. Photo storage -----------------------------------------------------------
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 values ('player-photos', 'player-photos', true, 5242880,
