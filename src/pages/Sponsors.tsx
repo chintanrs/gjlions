@@ -1,6 +1,20 @@
+import { useState } from 'react'
 import { PageHero, Top } from '@/components/Layout'
 import { ArrowIcon, Container, ExternalIcon, Headline, Loading, Reveal } from '@/components/ui'
 import { CLUB_EMAIL, sponsorLogo, useSponsors } from '@/lib/data'
+
+function CopyEmail() {
+  const [done, setDone] = useState(false)
+  return (
+    <button
+      type="button"
+      onClick={() => navigator.clipboard?.writeText(CLUB_EMAIL).then(() => { setDone(true); setTimeout(() => setDone(false), 2000) }).catch(() => {})}
+      className="min-h-11 text-sm text-muted hover:text-cream"
+    >
+      {done ? 'Email address copied' : <>Or copy <span className="font-extrabold text-cream underline">{CLUB_EMAIL}</span></>}
+    </button>
+  )
+}
 
 export default function Sponsors() {
   const { data } = useSponsors()
@@ -52,7 +66,7 @@ export default function Sponsors() {
                   <ArrowIcon />
                 </span>
               </a>
-              <span className="text-sm text-muted">We'll reply from {CLUB_EMAIL}</span>
+              <CopyEmail />
             </div>
           </section>
         </Container>

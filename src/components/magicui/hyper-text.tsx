@@ -2,6 +2,7 @@
 // keeps the site font (no monospace), keeps the original letter case, plays once when it
 // scrolls into view (hover/tap replay is off unless animateOnHover is set),
 // reads as plain text to screen readers, and skips the scramble when reduced motion is on.
+// Even with animateOnHover it never replays after the first time.
 import { useEffect, useRef, useState } from "react"
 import { useReducedMotion } from "motion/react"
 import { cn } from "@/lib/utils"
@@ -40,11 +41,12 @@ export function HyperText({
   const [isAnimating, setIsAnimating] = useState(false)
   const iterationCount = useRef(0)
   const elementRef = useRef<HTMLElement | null>(null)
+  const played = useRef(false)
 
   useEffect(() => { setDisplayText(children.split("")) }, [children])
 
   const trigger = () => {
-    if (animateOnHover && !isAnimating && !reduce) {
+    if (animateOnHover && !played.current && !isAnimating && !reduce) {
       iterationCount.current = 0
       setIsAnimating(true)
     }
@@ -72,6 +74,7 @@ export function HyperText({
   useEffect(() => {
     let frame: number | null = null
     if (isAnimating) {
+      played.current = true
       const maxIterations = children.length
       const start = performance.now()
       const animate = (now: number) => {
