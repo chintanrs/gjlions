@@ -1,0 +1,1065 @@
+{
+  "updated": "2026-12-05T02:19:47+00:00",
+  "items": [
+    {
+      "id": 27996239,
+      "club": "lions",
+      "date": "2026-10-31T14:39:00Z",
+      "opponent": "APEX PREDATORS",
+      "tournament": "Friendly",
+      "stage": null,
+      "ground": "County Court Park",
+      "city": "Mississauga",
+      "overs": 15,
+      "status": "won",
+      "result": "GJ Lions CC won by 6 wickets",
+      "toss": "APEX PREDATORS opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 96,
+          "wickets": 4,
+          "overs": "10.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 95,
+          "wickets": 10,
+          "overs": "13.3"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/27996239/individual/apex-predators-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 27993621,
+      "club": "lions",
+      "date": "2026-10-31T12:37:00Z",
+      "opponent": "APEX PREDATORS",
+      "tournament": "Friendly",
+      "stage": null,
+      "ground": "County Court Park",
+      "city": "Mississauga",
+      "overs": 15,
+      "status": "lost",
+      "result": "APEX PREDATORS won by 90 runs",
+      "toss": "APEX PREDATORS opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 83,
+          "wickets": 10,
+          "overs": "13.3"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 173,
+          "wickets": 5,
+          "overs": "15.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/27993621/individual/apex-predators-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 27599959,
+      "club": "lions",
+      "date": "2026-10-11T14:03:00Z",
+      "opponent": "Champlain Cricket Team (CCT)",
+      "tournament": "MPL 2.0 ( Mississauga premier League 2.0 )",
+      "stage": "Semi Final 2",
+      "ground": "Sandford farm park",
+      "city": "Mississauga",
+      "overs": 12,
+      "status": "lost",
+      "result": "Champlain Cricket Team (CCT) won by 40 runs",
+      "toss": "GJ Lions CC opt to field",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 47,
+          "wickets": 9,
+          "overs": "12.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 87,
+          "wickets": 10,
+          "overs": "12.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/27599959/mpl-2.0-mississauga-premier-league-2.0-/champlain-cricket-team-cct-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 27501424,
+      "club": "lions",
+      "date": "2026-10-04T20:48:00Z",
+      "opponent": "APEX PREDATORS",
+      "tournament": "MPL 2.0 ( Mississauga premier League 2.0 )",
+      "stage": "League Matches",
+      "ground": "Sandford farm park",
+      "city": "Mississauga",
+      "overs": 8,
+      "status": "lost",
+      "result": "APEX PREDATORS won by 7 runs",
+      "toss": "APEX PREDATORS opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 68,
+          "wickets": 7,
+          "overs": "8.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 75,
+          "wickets": 6,
+          "overs": "8.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/27501424/mpl-2.0-mississauga-premier-league-2.0-/apex-predators-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 27463560,
+      "club": "lions",
+      "date": "2026-10-03T21:39:00Z",
+      "opponent": "Kandam Boys Canada",
+      "tournament": "MPL 2.0 ( Mississauga premier League 2.0 )",
+      "stage": "League Matches",
+      "ground": "Sandford farm park",
+      "city": "Mississauga",
+      "overs": 8,
+      "status": "won",
+      "result": "GJ Lions CC won by 10 wickets",
+      "toss": "Kandam Boys Canada opt to field",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 71,
+          "wickets": 4,
+          "overs": "8.0"
+        },
+        {
+          "runs": 5,
+          "wickets": 0,
+          "overs": "0.4"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 71,
+          "wickets": 6,
+          "overs": "8.0"
+        },
+        {
+          "runs": 4,
+          "wickets": 2,
+          "overs": "0.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/27463560/mpl-2.0-mississauga-premier-league-2.0-/gj-lions-cc-vs-kandam-boys-canada/scorecard"
+    },
+    {
+      "id": 27463548,
+      "club": "lions",
+      "date": "2026-10-03T20:22:00Z",
+      "opponent": "Rising Stars",
+      "tournament": "MPL 2.0 ( Mississauga premier League 2.0 )",
+      "stage": "League Matches",
+      "ground": "Sandford farm park",
+      "city": "Mississauga",
+      "overs": 8,
+      "status": "won",
+      "result": "GJ Lions CC won by 22 runs",
+      "toss": "Rising Stars opt to field",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 60,
+          "wickets": 9,
+          "overs": "8.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 38,
+          "wickets": 8,
+          "overs": "8.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/27463548/mpl-2.0-mississauga-premier-league-2.0-/gj-lions-cc-vs-rising-stars/scorecard"
+    },
+    {
+      "id": 26804342,
+      "club": "lions",
+      "date": "2026-10-02T21:00:00Z",
+      "opponent": "City View Royals(CVR)",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "Flower City Brampton Cricket Pitch",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "lost",
+      "result": "City View Royals(CVR) won by 9 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 114,
+          "wickets": 4,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 115,
+          "wickets": 1,
+          "overs": "11.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26804342/spartans-autumn-ashes-2026/gj-lions-cc-vs-city-view-royalscvr/scorecard"
+    },
+    {
+      "id": 26804303,
+      "club": "lions",
+      "date": "2026-09-28T21:15:00Z",
+      "opponent": "Gujarat lions",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "Earnscliffe Ground A",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "lost",
+      "result": "Gujarat lions won by 6 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 155,
+          "wickets": 7,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 160,
+          "wickets": 4,
+          "overs": "11.4"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26804303/spartans-autumn-ashes-2026/gj-lions-cc-vs-gujarat-lions/scorecard"
+    },
+    {
+      "id": 26804278,
+      "club": "lions",
+      "date": "2026-09-25T21:21:00Z",
+      "opponent": "Fallingbrook Falcons",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "CreditView sandlewood pitch B",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "lost",
+      "result": "Fallingbrook Falcons won by 8 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 135,
+          "wickets": 10,
+          "overs": "14.5"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 141,
+          "wickets": 2,
+          "overs": "8.4"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26804278/spartans-autumn-ashes-2026/gj-lions-cc-vs-fallingbrook-falcons/scorecard"
+    },
+    {
+      "id": 26804239,
+      "club": "lions",
+      "date": "2026-09-18T21:34:00Z",
+      "opponent": "Spartans SSC",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "Earnscliffe Ground A",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "won",
+      "result": "GJ Lions CC won by 7 wickets",
+      "toss": "Spartans SSC opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 136,
+          "wickets": 3,
+          "overs": "11.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 135,
+          "wickets": 10,
+          "overs": "14.1"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26804239/spartans-autumn-ashes-2026/spartans-ssc-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 26804174,
+      "club": "lions",
+      "date": "2026-09-11T21:40:00Z",
+      "opponent": "Spartans SSC",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "CreditView sandlewood pitch B",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "won",
+      "result": "GJ Lions CC won by 114 runs",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 201,
+          "wickets": 7,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 87,
+          "wickets": 10,
+          "overs": "10.3"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26804174/spartans-autumn-ashes-2026/gj-lions-cc-vs-spartans-ssc/scorecard"
+    },
+    {
+      "id": 26707789,
+      "club": "lions",
+      "date": "2026-09-06T11:31:00Z",
+      "opponent": "Aditya Team",
+      "tournament": "GTA Premier League Season 4",
+      "stage": "League Matches",
+      "ground": "Petro Canada",
+      "city": "Mississauga",
+      "overs": 15,
+      "status": "won",
+      "result": "GJ Lions CC won by 54 runs",
+      "toss": "Aditya Team opt to field",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 130,
+          "wickets": 3,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 76,
+          "wickets": 10,
+          "overs": "13.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26707789/gta-premier-league-season-4/gj-lions-cc-vs-aditya-team/scorecard"
+    },
+    {
+      "id": 26803748,
+      "club": "lions",
+      "date": "2026-09-04T21:34:00Z",
+      "opponent": "Maple Warriors",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "CreditView sandlewood pitch B",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "lost",
+      "result": "Maple Warriors won by 5 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 101,
+          "wickets": 10,
+          "overs": "12.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 106,
+          "wickets": 5,
+          "overs": "14.4"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26803748/spartans-autumn-ashes-2026/gj-lions-cc-vs-maple-warriors/scorecard"
+    },
+    {
+      "id": 26707786,
+      "club": "lions",
+      "date": "2026-08-30T13:24:00Z",
+      "opponent": "Brampton lions",
+      "tournament": "GTA Premier League Season 4",
+      "stage": "League Matches",
+      "ground": "Petro Canada",
+      "city": "Mississauga",
+      "overs": 14,
+      "status": "lost",
+      "result": "Brampton lions won by 9 runs",
+      "toss": "GJ Lions CC opt to field",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 110,
+          "wickets": 8,
+          "overs": "14.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 119,
+          "wickets": 9,
+          "overs": "14.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26707786/gta-premier-league-season-4/brampton-lions-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 26273938,
+      "club": "lions",
+      "date": "2026-08-28T21:40:00Z",
+      "opponent": "Fallingbrook Falcons",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "CreditView sandlewood pitch B",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "lost",
+      "result": "Fallingbrook Falcons won by 89 runs",
+      "toss": "Fallingbrook Falcons opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 126,
+          "wickets": 7,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 215,
+          "wickets": 8,
+          "overs": "15.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26273938/spartans-autumn-ashes-2026/fallingbrook-falcons-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 26707774,
+      "club": "lions",
+      "date": "2026-08-23T13:14:00Z",
+      "opponent": "Toronto Spartans",
+      "tournament": "GTA Premier League Season 4",
+      "stage": "League Matches",
+      "ground": "Petro Canada",
+      "city": "Mississauga",
+      "overs": 15,
+      "status": "no-result",
+      "result": "Abandoned (raining)",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 22,
+          "wickets": 3,
+          "overs": "4.2"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 0,
+          "wickets": 0,
+          "overs": "0.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26707774/gta-premier-league-season-4/gj-lions-cc-vs-toronto-spartans/scorecard"
+    },
+    {
+      "id": 26582122,
+      "club": "titans",
+      "date": "2026-08-15T20:20:00Z",
+      "opponent": "Golden Eagles",
+      "tournament": "Vaughan Premier League - 2 (VPL 2026)",
+      "stage": "League Matches",
+      "ground": "Patricia Kemp",
+      "city": "Vaughan",
+      "overs": 15,
+      "status": "lost",
+      "result": "Golden Eagles won by 7 wickets",
+      "toss": "GJ Titans opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 53,
+          "wickets": 10,
+          "overs": "11.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 56,
+          "wickets": 3,
+          "overs": "7.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26582122/vaughan-premier-league-2-vpl-2026/gj-titans-vs-golden-eagles/scorecard"
+    },
+    {
+      "id": 26273936,
+      "club": "lions",
+      "date": "2026-08-14T21:45:00Z",
+      "opponent": "Maple Warriors",
+      "tournament": "Spartans - AUTUMN ASHES 2026",
+      "stage": "League Matches",
+      "ground": "CreditView sandlewood pitch B",
+      "city": "Brampton",
+      "overs": 15,
+      "status": "lost",
+      "result": "Maple Warriors won by 3 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 160,
+          "wickets": 9,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 163,
+          "wickets": 7,
+          "overs": "15.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26273936/spartans-autumn-ashes-2026/gj-lions-cc-vs-maple-warriors/scorecard"
+    },
+    {
+      "id": 24878519,
+      "club": "titans",
+      "date": "2026-08-08T20:00:00Z",
+      "opponent": "Bathinda cricket club",
+      "tournament": "Vaughan Premier League - 2 (VPL 2026)",
+      "stage": "League Matches",
+      "ground": "Patricia Kemp",
+      "city": "Vaughan",
+      "overs": 15,
+      "status": "won",
+      "result": "GJ Titans won by 9 runs",
+      "toss": "GJ Titans opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 93,
+          "wickets": 10,
+          "overs": "14.4"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 84,
+          "wickets": 8,
+          "overs": "14.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24878519/vaughan-premier-league-2-vpl-2026/gj-titans-vs-bathinda-cricket-club/scorecard"
+    },
+    {
+      "id": 26245709,
+      "club": "lions",
+      "date": "2026-08-01T11:52:00Z",
+      "opponent": "Bradford Dhurandhar",
+      "tournament": "GCGC CUP 2026",
+      "stage": "League Matches",
+      "ground": "Smithfield",
+      "city": "Etobicoke",
+      "overs": 12,
+      "status": "lost",
+      "result": "Bradford Dhurandhar won by 4 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 123,
+          "wickets": 5,
+          "overs": "12.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 126,
+          "wickets": 6,
+          "overs": "10.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26245709/gcgc-cup-2026/gj-lions-cc-vs-bradford-dhurandhar/scorecard"
+    },
+    {
+      "id": 26245694,
+      "club": "lions",
+      "date": "2026-08-01T10:38:00Z",
+      "opponent": "GTA RISERS",
+      "tournament": "GCGC CUP 2026",
+      "stage": "League Matches",
+      "ground": "Smithfield",
+      "city": "Etobicoke",
+      "overs": 12,
+      "status": "lost",
+      "result": "GTA RISERS won by 6 wickets",
+      "toss": "GTA RISERS opt to field",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 63,
+          "wickets": 8,
+          "overs": "12.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 67,
+          "wickets": 4,
+          "overs": "6.2"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26245694/gcgc-cup-2026/gj-lions-cc-vs-gta-risers/scorecard"
+    },
+    {
+      "id": 26244054,
+      "club": "lions",
+      "date": "2026-07-26T22:17:00Z",
+      "opponent": "Laker nation",
+      "tournament": "GCGC CUP 2026",
+      "stage": "League Matches",
+      "ground": "Smithfield",
+      "city": "Etobicoke",
+      "overs": 12,
+      "status": "lost",
+      "result": "Laker nation won by 7 wickets",
+      "toss": "GJ Lions CC opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 77,
+          "wickets": 10,
+          "overs": "11.4"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 81,
+          "wickets": 3,
+          "overs": "7.1"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26244054/gcgc-cup-2026/gj-lions-cc-vs-laker-nation/scorecard"
+    },
+    {
+      "id": 26243937,
+      "club": "lions",
+      "date": "2026-07-25T17:24:00Z",
+      "opponent": "Gcgc Jalsa",
+      "tournament": "GCGC CUP 2026",
+      "stage": "League Matches",
+      "ground": "Smithfield",
+      "city": "Etobicoke",
+      "overs": 12,
+      "status": "lost",
+      "result": "Gcgc Jalsa won by 131 runs",
+      "toss": "Gcgc Jalsa opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 89,
+          "wickets": 9,
+          "overs": "12.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 220,
+          "wickets": 1,
+          "overs": "12.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/26243937/gcgc-cup-2026/gcgc-jalsa-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 24878526,
+      "club": "titans",
+      "date": "2026-06-27T22:23:00Z",
+      "opponent": "MALWA UNITED",
+      "tournament": "Vaughan Premier League - 2 (VPL 2026)",
+      "stage": "League Matches",
+      "ground": "Patricia Kemp",
+      "city": "Vaughan",
+      "overs": 15,
+      "status": "lost",
+      "result": "MALWA UNITED won by 26 runs",
+      "toss": "MALWA UNITED opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 83,
+          "wickets": 9,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 109,
+          "wickets": 10,
+          "overs": "13.2"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24878526/vaughan-premier-league-2-vpl-2026/malwa-united-vs-gj-titans/scorecard"
+    },
+    {
+      "id": 24176600,
+      "club": "titans",
+      "date": "2026-06-26T21:51:00Z",
+      "opponent": "Spartans SSC",
+      "tournament": "SPARTANS FRIENDSHIP CUP 2026 T20 - Weekdays",
+      "stage": "League Matches",
+      "ground": "Creditview-Sandalwood B",
+      "city": "Brampton",
+      "overs": 20,
+      "status": "lost",
+      "result": "Spartans SSC won by 61 runs",
+      "toss": "Spartans SSC opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 161,
+          "wickets": 10,
+          "overs": "16.4"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 222,
+          "wickets": 6,
+          "overs": "20.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24176600/spartans-friendship-cup-2026-t20-weekdays/spartans-ssc-vs-gj-titans/scorecard"
+    },
+    {
+      "id": 25573725,
+      "club": "lions",
+      "date": "2026-06-21T22:30:00Z",
+      "opponent": "The Bahubalis",
+      "tournament": "Victory CUP",
+      "stage": "League Matches",
+      "ground": "Dixie Sandalwood",
+      "city": "Brampton",
+      "overs": 10,
+      "status": "lost",
+      "result": "The Bahubalis won by 89 runs",
+      "toss": "GJ Lions CC opt to field",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 61,
+          "wickets": 10,
+          "overs": "7.4"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 150,
+          "wickets": 10,
+          "overs": "9.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/25573725/victory-cup/the-bahubalis-vs-gj-lions-cc/scorecard"
+    },
+    {
+      "id": 25573607,
+      "club": "lions",
+      "date": "2026-06-21T20:09:00Z",
+      "opponent": "Toronto Galacticos B",
+      "tournament": "Victory CUP",
+      "stage": "League Matches",
+      "ground": "Dixie Sandalwood",
+      "city": "Brampton",
+      "overs": 10,
+      "status": "lost",
+      "result": "Toronto Galacticos B won by 7 wickets",
+      "toss": "Toronto Galacticos B opt to field",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 79,
+          "wickets": 6,
+          "overs": "10.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 80,
+          "wickets": 3,
+          "overs": "4.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/25573607/victory-cup/gj-lions-cc-vs-toronto-galacticos-b/scorecard"
+    },
+    {
+      "id": 24878532,
+      "club": "titans",
+      "date": "2026-06-20T20:00:00Z",
+      "opponent": "Scarborough Strikers",
+      "tournament": "Vaughan Premier League - 2 (VPL 2026)",
+      "stage": "League Matches",
+      "ground": "Patricia Kemp",
+      "city": "Vaughan",
+      "overs": 15,
+      "status": "lost",
+      "result": "Scarborough Strikers won by 4 wickets",
+      "toss": "GJ Titans opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 92,
+          "wickets": 9,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 96,
+          "wickets": 6,
+          "overs": "10.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24878532/vaughan-premier-league-2-vpl-2026/gj-titans-vs-scarborough-strikers/scorecard"
+    },
+    {
+      "id": 24878538,
+      "club": "titans",
+      "date": "2026-06-13T16:11:00Z",
+      "opponent": "Soul CC",
+      "tournament": "Vaughan Premier League - 2 (VPL 2026)",
+      "stage": "League Matches",
+      "ground": "Patricia Kemp",
+      "city": "Vaughan",
+      "overs": 15,
+      "status": "lost",
+      "result": "Soul CC won by 55 runs",
+      "toss": "Soul CC opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 125,
+          "wickets": 10,
+          "overs": "14.4"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 180,
+          "wickets": 6,
+          "overs": "15.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24878538/vaughan-premier-league-2-vpl-2026/soul-cc-vs-gj-titans/scorecard"
+    },
+    {
+      "id": 24176562,
+      "club": "titans",
+      "date": "2026-06-12T21:56:00Z",
+      "opponent": "Brampton Sharks",
+      "tournament": "SPARTANS FRIENDSHIP CUP 2026 T20 - Weekdays",
+      "stage": "League Matches",
+      "ground": "Creditview-Sandalwood B",
+      "city": "Brampton",
+      "overs": 20,
+      "status": "lost",
+      "result": "Brampton Sharks won by 52 runs",
+      "toss": "Brampton Sharks opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 172,
+          "wickets": 10,
+          "overs": "18.3"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 224,
+          "wickets": 6,
+          "overs": "20.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24176562/spartans-friendship-cup-2026-t20-weekdays/brampton-sharks-vs-gj-titans/scorecard"
+    },
+    {
+      "id": 24878542,
+      "club": "titans",
+      "date": "2026-06-06T18:46:00Z",
+      "opponent": "Indian strikers",
+      "tournament": "Vaughan Premier League - 2 (VPL 2026)",
+      "stage": "League Matches",
+      "ground": "Patricia Kemp",
+      "city": "Vaughan",
+      "overs": 15,
+      "status": "lost",
+      "result": "Indian strikers won by 13 runs",
+      "toss": "Indian strikers opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 161,
+          "wickets": 8,
+          "overs": "15.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 174,
+          "wickets": 2,
+          "overs": "15.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24878542/vaughan-premier-league-2-vpl-2026/indian-strikers-vs-gj-titans/scorecard"
+    },
+    {
+      "id": 24176482,
+      "club": "titans",
+      "date": "2026-05-22T21:35:00Z",
+      "opponent": "City View Royals(CVR)",
+      "tournament": "SPARTANS FRIENDSHIP CUP 2026 T20 - Weekdays",
+      "stage": "League Matches",
+      "ground": "Creditview-Sandalwood B",
+      "city": "Brampton",
+      "overs": 20,
+      "status": "lost",
+      "result": "City View Royals(CVR) won by 8 wickets",
+      "toss": "GJ Titans opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 129,
+          "wickets": 10,
+          "overs": "15.5"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 132,
+          "wickets": 2,
+          "overs": "5.1"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24176482/spartans-friendship-cup-2026-t20-weekdays/gj-titans-vs-city-view-royalscvr/scorecard"
+    },
+    {
+      "id": 24176416,
+      "club": "titans",
+      "date": "2026-05-15T21:32:00Z",
+      "opponent": "Gladiators",
+      "tournament": "SPARTANS FRIENDSHIP CUP 2026 T20 - Weekdays",
+      "stage": "League Matches",
+      "ground": "Creditview-Sandalwood B",
+      "city": "Brampton",
+      "overs": 20,
+      "status": "lost",
+      "result": "Gladiators won by 7 wickets",
+      "toss": "GJ Titans opt to bat",
+      "battedFirst": true,
+      "score": [
+        {
+          "runs": 134,
+          "wickets": 8,
+          "overs": "20.0"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 135,
+          "wickets": 3,
+          "overs": "11.5"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24176416/spartans-friendship-cup-2026-t20-weekdays/gj-titans-vs-gladiators/scorecard"
+    },
+    {
+      "id": 24176286,
+      "club": "titans",
+      "date": "2026-05-08T21:41:00Z",
+      "opponent": "Spartans SSC",
+      "tournament": "SPARTANS FRIENDSHIP CUP 2026 T20 - Weekdays",
+      "stage": "League Matches",
+      "ground": "Creditview-Sandalwood B",
+      "city": "Brampton",
+      "overs": 20,
+      "status": "lost",
+      "result": "Spartans SSC won by 83 runs",
+      "toss": "Spartans SSC opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 47,
+          "wickets": 10,
+          "overs": "11.3"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 130,
+          "wickets": 10,
+          "overs": "14.2"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24176286/spartans-friendship-cup-2026-t20-weekdays/spartans-ssc-vs-gj-titans/scorecard"
+    },
+    {
+      "id": 24176190,
+      "club": "titans",
+      "date": "2026-05-01T21:32:00Z",
+      "opponent": "Telugu Titans",
+      "tournament": "SPARTANS FRIENDSHIP CUP 2026 T20 - Weekdays",
+      "stage": "League Matches",
+      "ground": "Flower City Brampton Cricket Pitch",
+      "city": "Brampton",
+      "overs": 20,
+      "status": "lost",
+      "result": "Telugu Titans won by 64 runs",
+      "toss": "Telugu Titans opt to bat",
+      "battedFirst": false,
+      "score": [
+        {
+          "runs": 184,
+          "wickets": 10,
+          "overs": "17.3"
+        }
+      ],
+      "opponentScore": [
+        {
+          "runs": 248,
+          "wickets": 9,
+          "overs": "20.0"
+        }
+      ],
+      "scorecardUrl": "https://cricheroes.com/scorecard/24176190/spartans-friendship-cup-2026-t20-weekdays/telugu-titans-vs-gj-titans/scorecard"
+    }
+  ]
+}

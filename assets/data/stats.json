@@ -1,0 +1,2913 @@
+{
+  "updated": "2026-12-05T02:19:47+00:00",
+  "source": "Calculated from CricHeroes scorecards (completed matches only).",
+  "teams": {
+    "lions": {
+      "id": 13942355,
+      "name": "GJ Lions CC",
+      "url": "https://cricheroes.com/team-profile/13942355/gj-lions-cc/profile",
+      "record": {
+        "matches": 23,
+        "won": 6,
+        "lost": 16,
+        "noResult": 1,
+        "tossWon": 12,
+        "batFirst": 9,
+        "fieldFirst": 3,
+        "winPct": 26.1,
+        "winPctDecided": 27.3
+      }
+    },
+    "titans": {
+      "id": 13257354,
+      "name": "GJ Titans",
+      "url": "https://cricheroes.com/team-profile/13257354/gj-titans/profile",
+      "note": "Former club name; matches count towards GJ Lions CC.",
+      "record": {
+        "matches": 12,
+        "won": 1,
+        "lost": 11,
+        "noResult": 0,
+        "tossWon": 5,
+        "batFirst": 5,
+        "fieldFirst": 0,
+        "winPct": 8.3,
+        "winPctDecided": 8.3
+      }
+    },
+    "all": {
+      "name": "GJ Lions CC (incl. GJ Titans)",
+      "record": {
+        "matches": 35,
+        "won": 7,
+        "lost": 27,
+        "noResult": 1,
+        "tossWon": 17,
+        "batFirst": 14,
+        "fieldFirst": 3,
+        "winPct": 20.0,
+        "winPctDecided": 20.6
+      }
+    }
+  },
+  "players": [
+    {
+      "id": 49808932,
+      "name": "Deep Bhatt",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/49808932/deep-bhatt/matches",
+      "stats": {
+        "all": {
+          "matches": 30,
+          "batting": {
+            "innings": 30,
+            "notOuts": 0,
+            "runs": 549,
+            "balls": 386,
+            "highest": 89,
+            "highestNotOut": false,
+            "fours": 32,
+            "sixes": 48,
+            "thirties": 8,
+            "fifties": 1,
+            "ducks": 5,
+            "average": 18.3,
+            "strikeRate": 142.23
+          },
+          "bowling": {
+            "balls": 230,
+            "overs": "38.2",
+            "runs": 339,
+            "wickets": 21,
+            "maidens": 1,
+            "threeWickets": 3,
+            "best": "3/8",
+            "economy": 8.84,
+            "average": 16.14
+          },
+          "fielding": {
+            "catches": 7,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 19,
+          "batting": {
+            "innings": 19,
+            "notOuts": 0,
+            "runs": 329,
+            "balls": 223,
+            "highest": 49,
+            "highestNotOut": false,
+            "fours": 20,
+            "sixes": 29,
+            "thirties": 6,
+            "fifties": 0,
+            "ducks": 4,
+            "average": 17.32,
+            "strikeRate": 147.53
+          },
+          "bowling": {
+            "balls": 81,
+            "overs": "13.3",
+            "runs": 161,
+            "wickets": 6,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/14",
+            "economy": 11.93,
+            "average": 26.83
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 11,
+          "batting": {
+            "innings": 11,
+            "notOuts": 0,
+            "runs": 220,
+            "balls": 163,
+            "highest": 89,
+            "highestNotOut": false,
+            "fours": 12,
+            "sixes": 19,
+            "thirties": 2,
+            "fifties": 1,
+            "ducks": 1,
+            "average": 20.0,
+            "strikeRate": 134.97
+          },
+          "bowling": {
+            "balls": 149,
+            "overs": "24.5",
+            "runs": 178,
+            "wickets": 15,
+            "maidens": 1,
+            "threeWickets": 2,
+            "best": "3/8",
+            "economy": 7.17,
+            "average": 11.87
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 33298731,
+      "name": "Jay Gandhi",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/33298731/jay-gandhi/matches",
+      "stats": {
+        "all": {
+          "matches": 30,
+          "batting": {
+            "innings": 30,
+            "notOuts": 2,
+            "runs": 430,
+            "balls": 331,
+            "highest": 65,
+            "highestNotOut": false,
+            "fours": 53,
+            "sixes": 15,
+            "thirties": 3,
+            "fifties": 1,
+            "ducks": 3,
+            "average": 15.36,
+            "strikeRate": 129.91
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 9,
+            "stumpings": 0,
+            "runOuts": 2
+          }
+        },
+        "lions": {
+          "matches": 20,
+          "batting": {
+            "innings": 20,
+            "notOuts": 1,
+            "runs": 348,
+            "balls": 246,
+            "highest": 65,
+            "highestNotOut": false,
+            "fours": 46,
+            "sixes": 10,
+            "thirties": 2,
+            "fifties": 1,
+            "ducks": 2,
+            "average": 18.32,
+            "strikeRate": 141.46
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 5,
+            "stumpings": 0,
+            "runOuts": 2
+          }
+        },
+        "titans": {
+          "matches": 10,
+          "batting": {
+            "innings": 10,
+            "notOuts": 1,
+            "runs": 82,
+            "balls": 85,
+            "highest": 32,
+            "highestNotOut": true,
+            "fours": 7,
+            "sixes": 5,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 9.11,
+            "strikeRate": 96.47
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 9501795,
+      "name": "Aarjav Desai",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/9501795/aarjav-desai/matches",
+      "stats": {
+        "all": {
+          "matches": 15,
+          "batting": {
+            "innings": 15,
+            "notOuts": 5,
+            "runs": 406,
+            "balls": 229,
+            "highest": 66,
+            "highestNotOut": true,
+            "fours": 27,
+            "sixes": 24,
+            "thirties": 6,
+            "fifties": 2,
+            "ducks": 0,
+            "average": 40.6,
+            "strikeRate": 177.29
+          },
+          "bowling": {
+            "balls": 219,
+            "overs": "36.3",
+            "runs": 322,
+            "wickets": 16,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/9",
+            "economy": 8.82,
+            "average": 20.12
+          },
+          "fielding": {
+            "catches": 14,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 15,
+          "batting": {
+            "innings": 15,
+            "notOuts": 5,
+            "runs": 406,
+            "balls": 229,
+            "highest": 66,
+            "highestNotOut": true,
+            "fours": 27,
+            "sixes": 24,
+            "thirties": 6,
+            "fifties": 2,
+            "ducks": 0,
+            "average": 40.6,
+            "strikeRate": 177.29
+          },
+          "bowling": {
+            "balls": 219,
+            "overs": "36.3",
+            "runs": 322,
+            "wickets": 16,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/9",
+            "economy": 8.82,
+            "average": 20.12
+          },
+          "fielding": {
+            "catches": 14,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 33331661,
+      "name": "Viral Rupani",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/33331661/viral-rupani/matches",
+      "stats": {
+        "all": {
+          "matches": 32,
+          "batting": {
+            "innings": 29,
+            "notOuts": 2,
+            "runs": 360,
+            "balls": 270,
+            "highest": 76,
+            "highestNotOut": true,
+            "fours": 27,
+            "sixes": 21,
+            "thirties": 2,
+            "fifties": 1,
+            "ducks": 4,
+            "average": 13.33,
+            "strikeRate": 133.33
+          },
+          "bowling": {
+            "balls": 91,
+            "overs": "15.1",
+            "runs": 174,
+            "wickets": 9,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/18",
+            "economy": 11.47,
+            "average": 19.33
+          },
+          "fielding": {
+            "catches": 47,
+            "stumpings": 3,
+            "runOuts": 8
+          }
+        },
+        "lions": {
+          "matches": 22,
+          "batting": {
+            "innings": 19,
+            "notOuts": 1,
+            "runs": 177,
+            "balls": 145,
+            "highest": 33,
+            "highestNotOut": false,
+            "fours": 14,
+            "sixes": 8,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 9.83,
+            "strikeRate": 122.07
+          },
+          "bowling": {
+            "balls": 29,
+            "overs": "4.5",
+            "runs": 61,
+            "wickets": 4,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/1",
+            "economy": 12.62,
+            "average": 15.25
+          },
+          "fielding": {
+            "catches": 25,
+            "stumpings": 3,
+            "runOuts": 6
+          }
+        },
+        "titans": {
+          "matches": 10,
+          "batting": {
+            "innings": 10,
+            "notOuts": 1,
+            "runs": 183,
+            "balls": 125,
+            "highest": 76,
+            "highestNotOut": true,
+            "fours": 13,
+            "sixes": 13,
+            "thirties": 1,
+            "fifties": 1,
+            "ducks": 2,
+            "average": 20.33,
+            "strikeRate": 146.4
+          },
+          "bowling": {
+            "balls": 62,
+            "overs": "10.2",
+            "runs": 113,
+            "wickets": 5,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/18",
+            "economy": 10.94,
+            "average": 22.6
+          },
+          "fielding": {
+            "catches": 22,
+            "stumpings": 0,
+            "runOuts": 2
+          }
+        }
+      }
+    },
+    {
+      "id": 48209455,
+      "name": "Anup Ahir",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/48209455/anup-ahir/matches",
+      "stats": {
+        "all": {
+          "matches": 25,
+          "batting": {
+            "innings": 25,
+            "notOuts": 4,
+            "runs": 248,
+            "balls": 223,
+            "highest": 53,
+            "highestNotOut": false,
+            "fours": 18,
+            "sixes": 15,
+            "thirties": 1,
+            "fifties": 1,
+            "ducks": 2,
+            "average": 11.81,
+            "strikeRate": 111.21
+          },
+          "bowling": {
+            "balls": 179,
+            "overs": "29.5",
+            "runs": 362,
+            "wickets": 11,
+            "maidens": 0,
+            "threeWickets": 2,
+            "best": "4/18",
+            "economy": 12.13,
+            "average": 32.91
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 15,
+          "batting": {
+            "innings": 15,
+            "notOuts": 4,
+            "runs": 125,
+            "balls": 124,
+            "highest": 31,
+            "highestNotOut": false,
+            "fours": 5,
+            "sixes": 8,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 11.36,
+            "strikeRate": 100.81
+          },
+          "bowling": {
+            "balls": 95,
+            "overs": "15.5",
+            "runs": 210,
+            "wickets": 4,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/22",
+            "economy": 13.26,
+            "average": 52.5
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 10,
+          "batting": {
+            "innings": 10,
+            "notOuts": 0,
+            "runs": 123,
+            "balls": 99,
+            "highest": 53,
+            "highestNotOut": false,
+            "fours": 13,
+            "sixes": 7,
+            "thirties": 0,
+            "fifties": 1,
+            "ducks": 2,
+            "average": 12.3,
+            "strikeRate": 124.24
+          },
+          "bowling": {
+            "balls": 84,
+            "overs": "14",
+            "runs": 152,
+            "wickets": 7,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "4/18",
+            "economy": 10.86,
+            "average": 21.71
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 21554419,
+      "name": "Parshav Shah",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/21554419/parshav-shah/matches",
+      "stats": {
+        "all": {
+          "matches": 29,
+          "batting": {
+            "innings": 24,
+            "notOuts": 11,
+            "runs": 186,
+            "balls": 167,
+            "highest": 54,
+            "highestNotOut": true,
+            "fours": 21,
+            "sixes": 3,
+            "thirties": 0,
+            "fifties": 1,
+            "ducks": 2,
+            "average": 14.31,
+            "strikeRate": 111.38
+          },
+          "bowling": {
+            "balls": 209,
+            "overs": "34.5",
+            "runs": 419,
+            "wickets": 14,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/25",
+            "economy": 12.03,
+            "average": 29.93
+          },
+          "fielding": {
+            "catches": 5,
+            "stumpings": 0,
+            "runOuts": 3
+          }
+        },
+        "lions": {
+          "matches": 19,
+          "batting": {
+            "innings": 14,
+            "notOuts": 9,
+            "runs": 109,
+            "balls": 89,
+            "highest": 54,
+            "highestNotOut": true,
+            "fours": 14,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 1,
+            "ducks": 2,
+            "average": 21.8,
+            "strikeRate": 122.47
+          },
+          "bowling": {
+            "balls": 112,
+            "overs": "18.4",
+            "runs": 232,
+            "wickets": 8,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/25",
+            "economy": 12.43,
+            "average": 29.0
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 2
+          }
+        },
+        "titans": {
+          "matches": 10,
+          "batting": {
+            "innings": 10,
+            "notOuts": 2,
+            "runs": 77,
+            "balls": 78,
+            "highest": 24,
+            "highestNotOut": false,
+            "fours": 7,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 9.62,
+            "strikeRate": 98.72
+          },
+          "bowling": {
+            "balls": 97,
+            "overs": "16.1",
+            "runs": 187,
+            "wickets": 6,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/5",
+            "economy": 11.57,
+            "average": 31.17
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 30576031,
+      "name": "Harsh Arbastani",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/30576031/harsh-arbastani/matches",
+      "stats": {
+        "all": {
+          "matches": 14,
+          "batting": {
+            "innings": 14,
+            "notOuts": 1,
+            "runs": 185,
+            "balls": 117,
+            "highest": 56,
+            "highestNotOut": true,
+            "fours": 7,
+            "sixes": 21,
+            "thirties": 1,
+            "fifties": 1,
+            "ducks": 4,
+            "average": 14.23,
+            "strikeRate": 158.12
+          },
+          "bowling": {
+            "balls": 34,
+            "overs": "5.4",
+            "runs": 73,
+            "wickets": 1,
+            "maidens": 1,
+            "threeWickets": 0,
+            "best": "1/11",
+            "economy": 12.88,
+            "average": 73.0
+          },
+          "fielding": {
+            "catches": 5,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 14,
+          "batting": {
+            "innings": 14,
+            "notOuts": 1,
+            "runs": 185,
+            "balls": 117,
+            "highest": 56,
+            "highestNotOut": true,
+            "fours": 7,
+            "sixes": 21,
+            "thirties": 1,
+            "fifties": 1,
+            "ducks": 4,
+            "average": 14.23,
+            "strikeRate": 158.12
+          },
+          "bowling": {
+            "balls": 34,
+            "overs": "5.4",
+            "runs": 73,
+            "wickets": 1,
+            "maidens": 1,
+            "threeWickets": 0,
+            "best": "1/11",
+            "economy": 12.88,
+            "average": 73.0
+          },
+          "fielding": {
+            "catches": 5,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 50126885,
+      "name": "Swapnil Patel",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/50126885/swapnil-patel/matches",
+      "stats": {
+        "all": {
+          "matches": 13,
+          "batting": {
+            "innings": 12,
+            "notOuts": 1,
+            "runs": 127,
+            "balls": 117,
+            "highest": 26,
+            "highestNotOut": false,
+            "fours": 15,
+            "sixes": 3,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 11.55,
+            "strikeRate": 108.55
+          },
+          "bowling": {
+            "balls": 6,
+            "overs": "1",
+            "runs": 13,
+            "wickets": 1,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/13",
+            "economy": 13.0,
+            "average": 13.0
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 6,
+          "batting": {
+            "innings": 5,
+            "notOuts": 1,
+            "runs": 35,
+            "balls": 40,
+            "highest": 18,
+            "highestNotOut": false,
+            "fours": 4,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 8.75,
+            "strikeRate": 87.5
+          },
+          "bowling": {
+            "balls": 6,
+            "overs": "1",
+            "runs": 13,
+            "wickets": 1,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/13",
+            "economy": 13.0,
+            "average": 13.0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 7,
+          "batting": {
+            "innings": 7,
+            "notOuts": 0,
+            "runs": 92,
+            "balls": 77,
+            "highest": 26,
+            "highestNotOut": false,
+            "fours": 11,
+            "sixes": 3,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 13.14,
+            "strikeRate": 119.48
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 50451495,
+      "name": "Chintan Samosawala",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/50451495/chintan-samosawala/matches",
+      "stats": {
+        "all": {
+          "matches": 22,
+          "batting": {
+            "innings": 20,
+            "notOuts": 1,
+            "runs": 106,
+            "balls": 152,
+            "highest": 18,
+            "highestNotOut": false,
+            "fours": 8,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 5.58,
+            "strikeRate": 69.74
+          },
+          "bowling": {
+            "balls": 54,
+            "overs": "9",
+            "runs": 97,
+            "wickets": 2,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/4",
+            "economy": 10.78,
+            "average": 48.5
+          },
+          "fielding": {
+            "catches": 7,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 12,
+          "batting": {
+            "innings": 10,
+            "notOuts": 1,
+            "runs": 35,
+            "balls": 57,
+            "highest": 11,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 3.89,
+            "strikeRate": 61.4
+          },
+          "bowling": {
+            "balls": 12,
+            "overs": "2",
+            "runs": 9,
+            "wickets": 1,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/4",
+            "economy": 4.5,
+            "average": 9.0
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 10,
+          "batting": {
+            "innings": 10,
+            "notOuts": 0,
+            "runs": 71,
+            "balls": 95,
+            "highest": 18,
+            "highestNotOut": false,
+            "fours": 6,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 7.1,
+            "strikeRate": 74.74
+          },
+          "bowling": {
+            "balls": 42,
+            "overs": "7",
+            "runs": 88,
+            "wickets": 1,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/19",
+            "economy": 12.57,
+            "average": 88.0
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 33298701,
+      "name": "Alay Jha",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/33298701/alay-jha/matches",
+      "stats": {
+        "all": {
+          "matches": 15,
+          "batting": {
+            "innings": 12,
+            "notOuts": 3,
+            "runs": 104,
+            "balls": 78,
+            "highest": 26,
+            "highestNotOut": false,
+            "fours": 5,
+            "sixes": 12,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 11.56,
+            "strikeRate": 133.33
+          },
+          "bowling": {
+            "balls": 31,
+            "overs": "5.1",
+            "runs": 35,
+            "wickets": 1,
+            "maidens": 1,
+            "threeWickets": 0,
+            "best": "1/14",
+            "economy": 6.77,
+            "average": 35.0
+          },
+          "fielding": {
+            "catches": 5,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 8,
+          "batting": {
+            "innings": 5,
+            "notOuts": 2,
+            "runs": 31,
+            "balls": 18,
+            "highest": 23,
+            "highestNotOut": true,
+            "fours": 1,
+            "sixes": 4,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 10.33,
+            "strikeRate": 172.22
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 14,
+            "wickets": 1,
+            "maidens": 1,
+            "threeWickets": 0,
+            "best": "1/14",
+            "economy": 4.67,
+            "average": 14.0
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "titans": {
+          "matches": 7,
+          "batting": {
+            "innings": 7,
+            "notOuts": 1,
+            "runs": 73,
+            "balls": 60,
+            "highest": 26,
+            "highestNotOut": false,
+            "fours": 4,
+            "sixes": 8,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 12.17,
+            "strikeRate": 121.67
+          },
+          "bowling": {
+            "balls": 13,
+            "overs": "2.1",
+            "runs": 21,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 9.69,
+            "average": null
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 19866513,
+      "name": "Parth Shah",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/19866513/parth-shah/matches",
+      "stats": {
+        "all": {
+          "matches": 17,
+          "batting": {
+            "innings": 16,
+            "notOuts": 3,
+            "runs": 98,
+            "balls": 89,
+            "highest": 20,
+            "highestNotOut": true,
+            "fours": 7,
+            "sixes": 6,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 3,
+            "average": 7.54,
+            "strikeRate": 110.11
+          },
+          "bowling": {
+            "balls": 144,
+            "overs": "24",
+            "runs": 303,
+            "wickets": 10,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/54",
+            "economy": 12.62,
+            "average": 30.3
+          },
+          "fielding": {
+            "catches": 6,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 14,
+          "batting": {
+            "innings": 13,
+            "notOuts": 2,
+            "runs": 95,
+            "balls": 81,
+            "highest": 20,
+            "highestNotOut": true,
+            "fours": 7,
+            "sixes": 6,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 8.64,
+            "strikeRate": 117.28
+          },
+          "bowling": {
+            "balls": 102,
+            "overs": "17",
+            "runs": 207,
+            "wickets": 7,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/12",
+            "economy": 12.18,
+            "average": 29.57
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "titans": {
+          "matches": 3,
+          "batting": {
+            "innings": 3,
+            "notOuts": 1,
+            "runs": 3,
+            "balls": 8,
+            "highest": 2,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 1.5,
+            "strikeRate": 37.5
+          },
+          "bowling": {
+            "balls": 42,
+            "overs": "7",
+            "runs": 96,
+            "wickets": 3,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/54",
+            "economy": 13.71,
+            "average": 32.0
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 23010572,
+      "name": "Shreeji Patel",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/23010572/shreeji-patel/matches",
+      "stats": {
+        "all": {
+          "matches": 13,
+          "batting": {
+            "innings": 10,
+            "notOuts": 1,
+            "runs": 86,
+            "balls": 56,
+            "highest": 35,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 9,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 9.56,
+            "strikeRate": 153.57
+          },
+          "bowling": {
+            "balls": 142,
+            "overs": "23.4",
+            "runs": 237,
+            "wickets": 13,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/15",
+            "economy": 10.01,
+            "average": 18.23
+          },
+          "fielding": {
+            "catches": 7,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 6,
+          "batting": {
+            "innings": 3,
+            "notOuts": 0,
+            "runs": 15,
+            "balls": 11,
+            "highest": 8,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 5.0,
+            "strikeRate": 136.36
+          },
+          "bowling": {
+            "balls": 41,
+            "overs": "6.5",
+            "runs": 79,
+            "wickets": 4,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/15",
+            "economy": 11.56,
+            "average": 19.75
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 7,
+          "batting": {
+            "innings": 7,
+            "notOuts": 1,
+            "runs": 71,
+            "balls": 45,
+            "highest": 35,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 8,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 11.83,
+            "strikeRate": 157.78
+          },
+          "bowling": {
+            "balls": 101,
+            "overs": "16.5",
+            "runs": 158,
+            "wickets": 9,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/7",
+            "economy": 9.39,
+            "average": 17.56
+          },
+          "fielding": {
+            "catches": 3,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 48173776,
+      "name": "Ron",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/48173776/ron/matches",
+      "stats": {
+        "all": {
+          "matches": 10,
+          "batting": {
+            "innings": 9,
+            "notOuts": 1,
+            "runs": 67,
+            "balls": 89,
+            "highest": 24,
+            "highestNotOut": false,
+            "fours": 8,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 3,
+            "average": 8.38,
+            "strikeRate": 75.28
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 4,
+          "batting": {
+            "innings": 3,
+            "notOuts": 0,
+            "runs": 12,
+            "balls": 21,
+            "highest": 10,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 4.0,
+            "strikeRate": 57.14
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 6,
+          "batting": {
+            "innings": 6,
+            "notOuts": 1,
+            "runs": 55,
+            "balls": 68,
+            "highest": 24,
+            "highestNotOut": false,
+            "fours": 7,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 11.0,
+            "strikeRate": 80.88
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 48173715,
+      "name": "Tapu",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/48173715/tapu/matches",
+      "stats": {
+        "all": {
+          "matches": 7,
+          "batting": {
+            "innings": 6,
+            "notOuts": 0,
+            "runs": 62,
+            "balls": 60,
+            "highest": 36,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 4,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 10.33,
+            "strikeRate": 103.33
+          },
+          "bowling": {
+            "balls": 48,
+            "overs": "8",
+            "runs": 93,
+            "wickets": 4,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/12",
+            "economy": 11.62,
+            "average": 23.25
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 3,
+          "batting": {
+            "innings": 2,
+            "notOuts": 0,
+            "runs": 12,
+            "balls": 14,
+            "highest": 12,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 6.0,
+            "strikeRate": 85.71
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 32,
+            "wickets": 2,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/12",
+            "economy": 10.67,
+            "average": 16.0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 4,
+          "batting": {
+            "innings": 4,
+            "notOuts": 0,
+            "runs": 50,
+            "balls": 46,
+            "highest": 36,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 3,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 12.5,
+            "strikeRate": 108.7
+          },
+          "bowling": {
+            "balls": 30,
+            "overs": "5",
+            "runs": 61,
+            "wickets": 2,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/40",
+            "economy": 12.2,
+            "average": 30.5
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 50142338,
+      "name": "Robin Joshi",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/50142338/robin-joshi/matches",
+      "stats": {
+        "all": {
+          "matches": 27,
+          "batting": {
+            "innings": 16,
+            "notOuts": 4,
+            "runs": 61,
+            "balls": 70,
+            "highest": 17,
+            "highestNotOut": false,
+            "fours": 5,
+            "sixes": 3,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 5,
+            "average": 5.08,
+            "strikeRate": 87.14
+          },
+          "bowling": {
+            "balls": 265,
+            "overs": "44.1",
+            "runs": 486,
+            "wickets": 21,
+            "maidens": 0,
+            "threeWickets": 3,
+            "best": "3/26",
+            "economy": 11.0,
+            "average": 23.14
+          },
+          "fielding": {
+            "catches": 12,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 16,
+          "batting": {
+            "innings": 8,
+            "notOuts": 3,
+            "runs": 28,
+            "balls": 35,
+            "highest": 9,
+            "highestNotOut": true,
+            "fours": 3,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 5.6,
+            "strikeRate": 80.0
+          },
+          "bowling": {
+            "balls": 103,
+            "overs": "17.1",
+            "runs": 200,
+            "wickets": 12,
+            "maidens": 0,
+            "threeWickets": 2,
+            "best": "3/26",
+            "economy": 11.65,
+            "average": 16.67
+          },
+          "fielding": {
+            "catches": 6,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "titans": {
+          "matches": 11,
+          "batting": {
+            "innings": 8,
+            "notOuts": 1,
+            "runs": 33,
+            "balls": 35,
+            "highest": 17,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 3,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 3,
+            "average": 4.71,
+            "strikeRate": 94.29
+          },
+          "bowling": {
+            "balls": 162,
+            "overs": "27",
+            "runs": 286,
+            "wickets": 9,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/28",
+            "economy": 10.59,
+            "average": 31.78
+          },
+          "fielding": {
+            "catches": 6,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 50126466,
+      "name": "Darshan Moradiya",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/50126466/darshan-moradiya/matches",
+      "stats": {
+        "all": {
+          "matches": 11,
+          "batting": {
+            "innings": 11,
+            "notOuts": 0,
+            "runs": 57,
+            "balls": 66,
+            "highest": 31,
+            "highestNotOut": false,
+            "fours": 6,
+            "sixes": 2,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 4,
+            "average": 5.18,
+            "strikeRate": 86.36
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 3,
+          "batting": {
+            "innings": 3,
+            "notOuts": 0,
+            "runs": 5,
+            "balls": 8,
+            "highest": 4,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 1.67,
+            "strikeRate": 62.5
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 8,
+          "batting": {
+            "innings": 8,
+            "notOuts": 0,
+            "runs": 52,
+            "balls": 58,
+            "highest": 31,
+            "highestNotOut": false,
+            "fours": 5,
+            "sixes": 2,
+            "thirties": 1,
+            "fifties": 0,
+            "ducks": 3,
+            "average": 6.5,
+            "strikeRate": 89.66
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 23449778,
+      "name": "Kardam Shah",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/23449778/kardam-shah/matches",
+      "stats": {
+        "all": {
+          "matches": 12,
+          "batting": {
+            "innings": 7,
+            "notOuts": 1,
+            "runs": 56,
+            "balls": 43,
+            "highest": 22,
+            "highestNotOut": true,
+            "fours": 5,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 9.33,
+            "strikeRate": 130.23
+          },
+          "bowling": {
+            "balls": 198,
+            "overs": "33",
+            "runs": 266,
+            "wickets": 18,
+            "maidens": 1,
+            "threeWickets": 1,
+            "best": "6/23",
+            "economy": 8.06,
+            "average": 14.78
+          },
+          "fielding": {
+            "catches": 6,
+            "stumpings": 0,
+            "runOuts": 2
+          }
+        },
+        "lions": {
+          "matches": 12,
+          "batting": {
+            "innings": 7,
+            "notOuts": 1,
+            "runs": 56,
+            "balls": 43,
+            "highest": 22,
+            "highestNotOut": true,
+            "fours": 5,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 9.33,
+            "strikeRate": 130.23
+          },
+          "bowling": {
+            "balls": 198,
+            "overs": "33",
+            "runs": 266,
+            "wickets": 18,
+            "maidens": 1,
+            "threeWickets": 1,
+            "best": "6/23",
+            "economy": 8.06,
+            "average": 14.78
+          },
+          "fielding": {
+            "catches": 6,
+            "stumpings": 0,
+            "runOuts": 2
+          }
+        }
+      }
+    },
+    {
+      "id": 30574962,
+      "name": "Neel Damani",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/30574962/neel-damani/matches",
+      "stats": {
+        "all": {
+          "matches": 8,
+          "batting": {
+            "innings": 7,
+            "notOuts": 3,
+            "runs": 56,
+            "balls": 57,
+            "highest": 18,
+            "highestNotOut": true,
+            "fours": 5,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 14.0,
+            "strikeRate": 98.25
+          },
+          "bowling": {
+            "balls": 68,
+            "overs": "11.2",
+            "runs": 154,
+            "wickets": 6,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/30",
+            "economy": 13.59,
+            "average": 25.67
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 4,
+          "batting": {
+            "innings": 3,
+            "notOuts": 2,
+            "runs": 22,
+            "balls": 14,
+            "highest": 18,
+            "highestNotOut": true,
+            "fours": 4,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 22.0,
+            "strikeRate": 157.14
+          },
+          "bowling": {
+            "balls": 20,
+            "overs": "3.2",
+            "runs": 42,
+            "wickets": 3,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/6",
+            "economy": 12.6,
+            "average": 14.0
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "titans": {
+          "matches": 4,
+          "batting": {
+            "innings": 4,
+            "notOuts": 1,
+            "runs": 34,
+            "balls": 43,
+            "highest": 13,
+            "highestNotOut": true,
+            "fours": 1,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 11.33,
+            "strikeRate": 79.07
+          },
+          "bowling": {
+            "balls": 48,
+            "overs": "8",
+            "runs": 112,
+            "wickets": 3,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/30",
+            "economy": 14.0,
+            "average": 37.33
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 351768,
+      "name": "Ankit",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/351768/ankit/matches",
+      "stats": {
+        "all": {
+          "matches": 2,
+          "batting": {
+            "innings": 2,
+            "notOuts": 1,
+            "runs": 25,
+            "balls": 36,
+            "highest": 17,
+            "highestNotOut": true,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 25.0,
+            "strikeRate": 69.44
+          },
+          "bowling": {
+            "balls": 24,
+            "overs": "4",
+            "runs": 40,
+            "wickets": 3,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/13",
+            "economy": 10.0,
+            "average": 13.33
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 2,
+          "batting": {
+            "innings": 2,
+            "notOuts": 1,
+            "runs": 25,
+            "balls": 36,
+            "highest": 17,
+            "highestNotOut": true,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 25.0,
+            "strikeRate": 69.44
+          },
+          "bowling": {
+            "balls": 24,
+            "overs": "4",
+            "runs": 40,
+            "wickets": 3,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/13",
+            "economy": 10.0,
+            "average": 13.33
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 50128479,
+      "name": "Jaitra Rewar",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/50128479/jaitra-rewar/matches",
+      "stats": {
+        "all": {
+          "matches": 18,
+          "batting": {
+            "innings": 11,
+            "notOuts": 7,
+            "runs": 17,
+            "balls": 27,
+            "highest": 5,
+            "highestNotOut": true,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 4.25,
+            "strikeRate": 62.96
+          },
+          "bowling": {
+            "balls": 252,
+            "overs": "42",
+            "runs": 472,
+            "wickets": 20,
+            "maidens": 0,
+            "threeWickets": 3,
+            "best": "3/31",
+            "economy": 11.24,
+            "average": 23.6
+          },
+          "fielding": {
+            "catches": 4,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 11,
+          "batting": {
+            "innings": 4,
+            "notOuts": 2,
+            "runs": 5,
+            "balls": 8,
+            "highest": 2,
+            "highestNotOut": true,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 2.5,
+            "strikeRate": 62.5
+          },
+          "bowling": {
+            "balls": 132,
+            "overs": "22",
+            "runs": 241,
+            "wickets": 12,
+            "maidens": 0,
+            "threeWickets": 2,
+            "best": "3/31",
+            "economy": 10.95,
+            "average": 20.08
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 7,
+          "batting": {
+            "innings": 7,
+            "notOuts": 5,
+            "runs": 12,
+            "balls": 19,
+            "highest": 5,
+            "highestNotOut": true,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 6.0,
+            "strikeRate": 63.16
+          },
+          "bowling": {
+            "balls": 120,
+            "overs": "20",
+            "runs": 231,
+            "wickets": 8,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/31",
+            "economy": 11.55,
+            "average": 28.88
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 53314494,
+      "name": "Harsh Jain",
+      "inSquad": true,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/53314494/harsh-jain/matches",
+      "stats": {
+        "all": {
+          "matches": 8,
+          "batting": {
+            "innings": 2,
+            "notOuts": 0,
+            "runs": 0,
+            "balls": 3,
+            "highest": 0,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 0.0,
+            "strikeRate": 0.0
+          },
+          "bowling": {
+            "balls": 112,
+            "overs": "18.4",
+            "runs": 175,
+            "wickets": 11,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "4/23",
+            "economy": 9.38,
+            "average": 15.91
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        },
+        "lions": {
+          "matches": 8,
+          "batting": {
+            "innings": 2,
+            "notOuts": 0,
+            "runs": 0,
+            "balls": 3,
+            "highest": 0,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 2,
+            "average": 0.0,
+            "strikeRate": 0.0
+          },
+          "bowling": {
+            "balls": 112,
+            "overs": "18.4",
+            "runs": 175,
+            "wickets": 11,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "4/23",
+            "economy": 9.38,
+            "average": 15.91
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 1
+          }
+        }
+      }
+    },
+    {
+      "id": 41898647,
+      "name": "Ronak Malde",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/41898647/ronak-malde/matches",
+      "stats": {
+        "all": {
+          "matches": 5,
+          "batting": {
+            "innings": 5,
+            "notOuts": 0,
+            "runs": 27,
+            "balls": 24,
+            "highest": 10,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 5.4,
+            "strikeRate": 112.5
+          },
+          "bowling": {
+            "balls": 30,
+            "overs": "5",
+            "runs": 58,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 11.6,
+            "average": null
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 2,
+          "batting": {
+            "innings": 2,
+            "notOuts": 0,
+            "runs": 5,
+            "balls": 8,
+            "highest": 3,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 2.5,
+            "strikeRate": 62.5
+          },
+          "bowling": {
+            "balls": 6,
+            "overs": "1",
+            "runs": 23,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 23.0,
+            "average": null
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 3,
+          "batting": {
+            "innings": 3,
+            "notOuts": 0,
+            "runs": 22,
+            "balls": 16,
+            "highest": 10,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 7.33,
+            "strikeRate": 137.5
+          },
+          "bowling": {
+            "balls": 24,
+            "overs": "4",
+            "runs": 35,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 8.75,
+            "average": null
+          },
+          "fielding": {
+            "catches": 2,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 31491052,
+      "name": "Manmohan Singh",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/31491052/manmohan-singh/matches",
+      "stats": {
+        "all": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 24,
+            "balls": 13,
+            "highest": 24,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 24.0,
+            "strikeRate": 184.62
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 24,
+            "balls": 13,
+            "highest": 24,
+            "highestNotOut": false,
+            "fours": 1,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 24.0,
+            "strikeRate": 184.62
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 30808096,
+      "name": "Kartik Patel Cricket Hamilton",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/30808096/kartik-patel-cricket-hamilton/matches",
+      "stats": {
+        "all": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 18,
+            "balls": 10,
+            "highest": 18,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 18.0,
+            "strikeRate": 180.0
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 24,
+            "wickets": 1,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/24",
+            "economy": 8.0,
+            "average": 24.0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 18,
+            "balls": 10,
+            "highest": 18,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 2,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 18.0,
+            "strikeRate": 180.0
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 24,
+            "wickets": 1,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "1/24",
+            "economy": 8.0,
+            "average": 24.0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 6363256,
+      "name": "Miku Patel",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/6363256/miku-patel/matches",
+      "stats": {
+        "all": {
+          "matches": 3,
+          "batting": {
+            "innings": 3,
+            "notOuts": 0,
+            "runs": 15,
+            "balls": 23,
+            "highest": 13,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 5.0,
+            "strikeRate": 65.22
+          },
+          "bowling": {
+            "balls": 36,
+            "overs": "6",
+            "runs": 66,
+            "wickets": 6,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/14",
+            "economy": 11.0,
+            "average": 11.0
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 3,
+          "batting": {
+            "innings": 3,
+            "notOuts": 0,
+            "runs": 15,
+            "balls": 23,
+            "highest": 13,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 5.0,
+            "strikeRate": 65.22
+          },
+          "bowling": {
+            "balls": 36,
+            "overs": "6",
+            "runs": 66,
+            "wickets": 6,
+            "maidens": 0,
+            "threeWickets": 1,
+            "best": "3/14",
+            "economy": 11.0,
+            "average": 11.0
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 19807878,
+      "name": "Abhishek Jane",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/19807878/abhishek-jane/matches",
+      "stats": {
+        "all": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 8,
+            "balls": 4,
+            "highest": 8,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 8.0,
+            "strikeRate": 200.0
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 45,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 15.0,
+            "average": null
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 8,
+            "balls": 4,
+            "highest": 8,
+            "highestNotOut": false,
+            "fours": 2,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 8.0,
+            "strikeRate": 200.0
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 45,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 15.0,
+            "average": null
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 30436372,
+      "name": "Ankit Brar",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/30436372/ankit-brar/matches",
+      "stats": {
+        "all": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 6,
+            "balls": 3,
+            "highest": 6,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 6.0,
+            "strikeRate": 200.0
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 15,
+            "wickets": 2,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/15",
+            "economy": 5.0,
+            "average": 7.5
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 6,
+            "balls": 3,
+            "highest": 6,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 1,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 6.0,
+            "strikeRate": 200.0
+          },
+          "bowling": {
+            "balls": 18,
+            "overs": "3",
+            "runs": 15,
+            "wickets": 2,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/15",
+            "economy": 5.0,
+            "average": 7.5
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 33331905,
+      "name": "Chaitanya Jain",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/33331905/chaitanya-jain/matches",
+      "stats": {
+        "all": {
+          "matches": 2,
+          "batting": {
+            "innings": 2,
+            "notOuts": 0,
+            "runs": 1,
+            "balls": 10,
+            "highest": 1,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 0.5,
+            "strikeRate": 10.0
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 2,
+          "batting": {
+            "innings": 2,
+            "notOuts": 0,
+            "runs": 1,
+            "balls": 10,
+            "highest": 1,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 0.5,
+            "strikeRate": 10.0
+          },
+          "bowling": {
+            "balls": 0,
+            "overs": "0",
+            "runs": 0,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": null,
+            "average": null
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 53796802,
+      "name": "Samarth Jha",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/53796802/samarth-jha/matches",
+      "stats": {
+        "all": {
+          "matches": 3,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 1,
+            "balls": 1,
+            "highest": 1,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 1.0,
+            "strikeRate": 100.0
+          },
+          "bowling": {
+            "balls": 30,
+            "overs": "5",
+            "runs": 44,
+            "wickets": 4,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/6",
+            "economy": 8.8,
+            "average": 11.0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "lions": {
+          "matches": 3,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 1,
+            "balls": 1,
+            "highest": 1,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 0,
+            "average": 1.0,
+            "strikeRate": 100.0
+          },
+          "bowling": {
+            "balls": 30,
+            "overs": "5",
+            "runs": 44,
+            "wickets": 4,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": "2/6",
+            "economy": 8.8,
+            "average": 11.0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "id": 42494955,
+      "name": "Shane Turner",
+      "inSquad": false,
+      "cricheroesUrl": "https://cricheroes.com/player-profile/42494955/shane-turner/matches",
+      "stats": {
+        "all": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 0,
+            "balls": 1,
+            "highest": 0,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 0.0,
+            "strikeRate": 0.0
+          },
+          "bowling": {
+            "balls": 12,
+            "overs": "2",
+            "runs": 16,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 8.0,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "titans": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 0,
+            "balls": 1,
+            "highest": 0,
+            "highestNotOut": false,
+            "fours": 0,
+            "sixes": 0,
+            "thirties": 0,
+            "fifties": 0,
+            "ducks": 1,
+            "average": 0.0,
+            "strikeRate": 0.0
+          },
+          "bowling": {
+            "balls": 12,
+            "overs": "2",
+            "runs": 16,
+            "wickets": 0,
+            "maidens": 0,
+            "threeWickets": 0,
+            "best": null,
+            "economy": 8.0,
+            "average": null
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    }
+  ]
+}
