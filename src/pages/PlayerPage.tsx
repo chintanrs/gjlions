@@ -1,0 +1,138 @@
+import { Link, useParams } from 'react-router-dom'
+import { NumberTicker } from '@/components/magicui/number-ticker'
+import { HyperText } from '@/components/magicui/hyper-text'
+import { Top } from '@/components/Layout'
+import { Avatar, Container, ExternalIcon, Loading, Reveal, SectionTitle } from '@/components/ui'
+import { usePlayers } from '@/lib/data'
+import { Badges, roleLabel } from './Squad'
+import NotFound from './NotFound'
+
+function Block({ title, lead, leadLabel, rows, decimals = 0 }: { title: string; lead: number; leadLabel: string; rows: [string, string | number | null][]; decimals?: number }) {
+  return (
+    <Reveal className="flex-1 basis-[300px]">
+      <section className="h-full rounded-[20px] bg-navy p-6 sm:p-7">
+        <h2 className="display text-[30px]">{title}</h2>
+        <p className="mt-3 flex items-baseline gap-2.5">
+          <span className="display text-[80px] text-red-soft sm:text-[88px]"><NumberTicker value={lead} decimalPlaces={decimals} /></span>
+          <span className="font-bold text-mist">{leadLabel}</span>
+        </p>
+        <dl className="mt-3">
+          {rows.map(([k, v]) => (
+            <div key={k} className="flex justify-between gap-3 border-b border-navy-2 py-3">
+              <dt className="text-muted">{k}</dt>
+              <dd className="m-0 font-extrabold tabular-nums">{v ?? '—'}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    </Reveal>
+  )
+}
+
+const tidyStyle = (s: string | null) =>
+  s ? s.replace(/^(Right|Left) Handed Bat$/i, '$1-handed bat').replace(/^(Right|Left) Arm /i, '$1-arm ').replace(/(-arm )(.)/, (_m, a, b) => a + b.toLowerCase()) : null
+
+export default function PlayerPage() {
+  const { slug } = useParams()
+  const { data: players } = usePlayers()
+  if (!players)
+    return (
+      <>
+        <Top><Loading /></Top>
+      </>
+    )
+  const p = players.find((x) => x.slug === slug)
+  if (!p) return <NotFound />
+  const s = p.stats
+  const first = p.name.split(' ')[0]
+  const details = [roleLabel(p.role), tidyStyle(p.batting_style), p.bowling_style !== "Doesn't bowl" && tidyStyle(p.bowling_style)].filter(Boolean).join(' · ')
+
+  return (
+    <>
+      <Top>
+        <Container className="pb-12 pt-6 sm:pb-16 sm:pt-10">
+          <div className="flex max-w-[74%] flex-col gap-6 sm:max-w-[80%] sm:flex-row sm:items-center sm:gap-8">
+            <Avatar name={p.name} photo={p.photo} className="h-[120px] w-[120px] shrink-0 rounded-full bg-navy text-cream ring-4 ring-cream sm:h-[168px] sm:w-[168px]" textClass="text-[56px] sm:text-[76px]" />
+            <div className="min-w-0">
+              <p className="eyebrow flex items-center gap-3 text-red-dark">
+                Player profile {p.shirt_number != null && <span className="text-navy-deep">· #{p.shirt_number}</span>}
+                <Badges p={p} />
+              </p>
+              <h1 className="display mt-2 text-[56px] sm:text-[96px] lg:text-[112px]">
+                <HyperText as="span" duration={1000} className="whitespace-normal">{p.name}</HyperText>
+              </h1>
+              <p className="mt-3 text-[16px] font-bold sm:text-lg">{details}</p>
+            </div>
+          </div>
+        </Container>
+      </Top>
+      <main id="main">
+        <Container className="pt-10 sm:pt-14">
+          {s ? (
+            <>
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <p className="text-muted">
+                  2026 season · <NumberTicker value={s.matches} /> matches
+                </p>
+                {p.cricheroesUrl && (
+                  <a href={p.cricheroesUrl} target="_blank" rel="noreferrer" className="flex min-h-11 items-center gap-1 font-extrabold text-red-soft hover:text-cream">
+                    View on CricHeroes <ExternalIcon />
+                  </a>
+                )}
+              </div>
+              <div className="mt-6 flex flex-wrap gap-4">
+                <Block
+                  title="Batting"
+                  lead={s.batting.runs}
+                  leadLabel="runs"
+                  rows={[
+                    ['Innings', s.batting.innings],
+                    ['Highest score', `${s.batting.highest}${s.batting.highestNotOut ? '*' : ''}`],
+                    ['Average', s.batting.average],
+                    ['Strike rate', s.batting.strikeRate],
+                    ['Fours / sixes', `${s.batting.fours} / ${s.batting.sixes}`],
+                    ['30s / 50s', `${s.batting.thirties} / ${s.batting.fifties}`],
+                  ]}
+                />
+                <Block
+                  title="Bowling"
+                  lead={s.bowling.wickets}
+                  leadLabel="wickets"
+                  rows={[
+                    ['Overs', s.bowling.overs],
+                    ['Best', s.bowling.best],
+                    ['Economy', s.bowling.economy],
+                    ['Average', s.bowling.average],
+                    ['3-wicket hauls', s.bowling.threeWickets],
+                    ['Maidens', s.bowling.maidens],
+                  ]}
+                />
+                <Block
+                  title="Fielding"
+                  lead={s.fielding.catches}
+                  leadLabel="catches"
+                  rows={[
+                    ['Stumpings', s.fielding.stumpings],
+                    ['Run outs', s.fielding.runOuts],
+                  ]}
+                />
+              </div>
+            </>
+          ) : (
+            <p className="rounded-[20px] bg-navy p-8 text-mist">No matches yet. Stats show here after {first}'s first game.</p>
+          )}
+
+          {p.bio && (
+            <section className="mt-14">
+              <SectionTitle>{`About ${first}`}</SectionTitle>
+              <p className="mt-4 max-w-[640px] text-lg leading-relaxed text-mist">{p.bio}</p>
+            </section>
+          )}
+          <Link to="/squad" className="mt-12 inline-flex min-h-11 items-center font-extrabold text-red-soft hover:text-cream">
+            ← Back to the squad
+          </Link>
+        </Container>
+      </main>
+    </>
+  )
+}

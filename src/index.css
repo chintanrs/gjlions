@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #132B45;
+  --color-navy-deep: #0B1626;
+  --color-navy-2: #1B3654;
+  --color-line: #34506F;
+  --color-line-2: #5A7594;
+  --color-red: #C8202F;
+  --color-red-dark: #A3192A;
+  --color-red-soft: #F05A64;
+  --color-gold: #DCA447;
+  --color-cream: #F5F2E9;
+  --color-mist: #C9D3DF;
+  --color-muted: #9FB0C4;
+
+  --font-display: "Saira Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-navy-deep text-cream font-sans antialiased; margin: 0; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; border-radius: 6px; }
+  /* 16px inputs keep phones from zooming in on focus */
+  input, select, textarea { font-size: 16px; }
+  button { cursor: pointer; }
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.88;
+}
+
+@utility eyebrow {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+@utility stripe {
+  position: absolute;
+  top: -40px;
+  height: calc(100% + 80px);
+  transform: skewX(-22deg);
+  pointer-events: none;
+}
+
+/* On phones the hero is tall and narrow: a gentler slant keeps the stripes clear of the text */
+@media (max-width: 639px) {
+  .hero-stripes .stripe { transform: skewX(-8deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

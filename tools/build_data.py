@@ -4,13 +4,13 @@ Input (made in the browser from CricHeroes scorecards):
   matches_raw.txt  one line per match, fields joined with "~"
   players_raw.txt  one line per player per scope (A = club, L = GJ Lions CC, T = GJ Titans)
 Output:
-  assets/data/matches.json, assets/data/stats.json
+  public/data/matches.json, public/data/stats.json
 Usage: python3 tools/build_data.py RAW_DIR
 """
 import json, re, sys, datetime, pathlib
 
 RAW = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.')
-OUT = pathlib.Path(__file__).resolve().parent.parent / 'assets' / 'data'
+OUT = pathlib.Path(__file__).resolve().parent.parent / 'public' / 'data'
 BASE = 'https://cricheroes.com'
 TEAMS = {
     'lions': {'id': 13942355, 'name': 'GJ Lions CC', 'url': BASE + '/team-profile/13942355/gj-lions-cc/profile'},
@@ -18,14 +18,14 @@ TEAMS = {
                'note': 'Former club name; matches count towards GJ Lions CC.'},
 }
 CLUB = {'L': 'lions', 'T': 'titans', 'A': 'all'}
-# The squad as listed by the club (CricHeroes player id -> profile slug)
+# Fallback squad (CricHeroes player id -> slug). The live squad, names and order come from Supabase.
 SQUAD = {
     21554419: 'parshav-shah', 9501795: 'aarjav-desai', 33298701: 'alay-jha', 351768: 'ankit',
-    48209455: 'anup-ahir', 50451495: 'chintan-samosawala', 50126466: 'darshan-moradiya',
+    48209455: 'anup-ahir', 50451495: 'chintan-samosawala', 50126466: 'darshan-morodiya',
     49808932: 'deep-bhatt', 30576031: 'harsh-arbastani', 53314494: 'harsh-jain', 50128479: 'jaitra-rewar',
     33298731: 'jay-gandhi', 23449778: 'kardam-shah', 30574962: 'neel-damani', 19866513: 'parth-shah',
-    50142338: 'robin-joshi', 48173776: 'ron', 23010572: 'shreeji-patel', 50126885: 'swapnil-patel',
-    48173715: 'tapu', 33331661: 'viral-rupani',
+    50142338: 'robin-joshi', 48173776: 'ronak-swaraj', 23010572: 'shreeji-patel', 50126885: 'swapnil-patel',
+    48173715: 'tapasvi', 33331661: 'viral-rupani', 33331905: 'chaitanya-jain',
 }
 
 

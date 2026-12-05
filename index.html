@@ -1,70 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GJ Lions | Official Website</title>
-
-  <!-- Favicon (logo.png) -->
-  <link rel="icon" type="image/png" href="assets/images/logo.png" />
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="assets/css/home-single.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GJ Lions Cricket Club</title>
+<meta name="description" content="GJ Lions Cricket Club: squad, results and stats from our 2026 season. Season 2 starts June 2027.">
+<meta name="theme-color" content="#C8202F">
+<meta property="og:title" content="GJ Lions Cricket Club">
+<meta property="og:description" content="Squad, results and stats. Season 2 starts June 2027.">
+<meta property="og:image" content="https://gjlionscc.com/images/icon-512.png">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/images/icon-192.png">
 </head>
-
 <body>
-<section class="scene" id="scene">
-
-  <div class="scene-hint">Tap the emblem to explore</div>
-
-  <!-- Center Logo -->
-  <button class="logo-core" id="logoCore" type="button" aria-label="Open menu">
-    <img src="assets/images/logo.png" alt="GJ Lions logo">
-  </button>
-
-  <!-- Radial Menu -->
-  <div class="radial-menu" aria-label="Primary navigation">
-    <button class="menu-item" data-key="squad" type="button" aria-label="Squad">
-      <img src="assets/images/squad.png" alt="">
-      <span>Squad</span>
-    </button>
-
-    <button class="menu-item" data-key="fixtures" type="button" aria-label="Fixtures">
-      <img src="assets/images/fixtures.png" alt="">
-      <span>Fixtures</span>
-    </button>
-
-    <button class="menu-item" data-key="gallery" type="button" aria-label="Gallery">
-      <img src="assets/images/gallery.png" alt="">
-      <span>Gallery</span>
-    </button>
-
-    <button class="menu-item" data-key="about" type="button" aria-label="About Us">
-      <svg class="menu-svg" viewBox="0 0 24 24" aria-hidden="true">
-        <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10
-        10-4.48 10-10S17.52 2 12 2zm0 4.6a1.4 1.4 0 110 2.8 1.4 1.4 0 010-2.8z
-        M13.2 18h-2.4v-8h2.4v8z"/>
-      </svg>
-      <span>About Us</span>
-    </button>
-  </div>
-
-  <!-- Overlay -->
-  <div class="overlay" id="overlay" aria-hidden="true">
-    <div class="overlay-content" role="dialog" aria-modal="true">
-      <button class="close-btn" id="closeOverlay" type="button" aria-label="Close">✕</button>
-      <div id="overlayBody"></div>
-    </div>
-  </div>
-
-  <!-- POWERING THE PRIDE (Sponsors trigger) -->
-<div class="sponsor-trigger" id="sponsorTrigger">
-  <div class="sponsor-hint">Tap to view</div>
-  <div class="sponsor-text">Our Sponsors</div>
-</div>
-
-</section>
-
-<script src="assets/js/home-single.js"></script>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
 </body>
 </html>

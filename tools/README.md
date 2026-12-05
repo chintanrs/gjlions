@@ -1,6 +1,6 @@
 # Stats data
 
-`assets/data/stats.json` and `assets/data/matches.json` are built from CricHeroes scorecards for
+`public/data/stats.json` and `public/data/matches.json` are built from CricHeroes scorecards for
 GJ Lions CC (team 13942355) and the club's former name, GJ Titans (team 13257354).
 
 - Every completed match's scorecard is read, then batting, bowling and fielding are added up per player.
