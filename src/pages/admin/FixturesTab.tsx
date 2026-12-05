@@ -66,7 +66,7 @@ export default function FixturesTab({ onChange }: { onChange: () => void }) {
         <p className="text-muted">Loading…</p>
       ) : !upcoming.length ? (
         <p className="rounded-[20px] border-[1.5px] border-dashed border-line p-8 text-center text-mist">
-          <b className="text-cream">No fixtures yet.</b> Next season starts June 2027. Games you add show on the home page and the Matches page, soonest first, and drop off once the date has passed.
+          <b className="text-cream">No fixtures yet.</b> The new season starts in spring 2027. Games you add show on the home page and the Matches page, soonest first, and drop off once the date has passed.
         </p>
       ) : (
         <div className="flex flex-col gap-2.5">

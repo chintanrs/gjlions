@@ -54,23 +54,19 @@ export default function Home() {
         </Container>
       </Top>
 
-      <section className="bg-navy">
-        <Container className="flex flex-col gap-3 py-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-7">
-          <p className="eyebrow text-red-soft">{next ? 'Next match' : 'Off season'}</p>
-          <p className="display flex-1 text-[30px] sm:text-[36px]">{next ? `GJ Lions vs ${next.opponent}` : 'Season 2 starts June 2027'}</p>
-          {next ? (
+      {next && (
+        <section className="bg-navy">
+          <Container className="flex flex-col gap-3 py-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-7">
+            <p className="eyebrow text-red-soft">Next match</p>
+            <p className="display flex-1 text-[30px] sm:text-[36px]">GJ Lions vs {next.opponent}</p>
             <p className="text-mist">
               {fmtDate(next.match_date)}
               {next.start_time ? ` · ${next.start_time}` : ''}
               {next.ground ? ` · ${next.ground}` : ''}
             </p>
-          ) : (
-            <Link to="/matches" className="flex min-h-12 items-center gap-2 self-start rounded-full bg-red px-6 font-extrabold text-white no-underline hover:bg-red-dark">
-              See 2026 results <ArrowIcon />
-            </Link>
-          )}
-        </Container>
-      </section>
+          </Container>
+        </section>
+      )}
 
       <main id="main">
         <Container>
@@ -116,7 +112,7 @@ export default function Home() {
           <section className="mt-16 flex flex-col gap-7 rounded-[20px] border-[1.5px] border-red p-7 sm:mt-24 sm:flex-row sm:items-center sm:justify-between sm:p-12">
             <div>
               <Headline as="h2" lines={['Join the pride.']} className="text-[56px] text-red-soft sm:text-[88px]" />
-              <p className="mt-4 max-w-[480px] text-[17px] leading-relaxed text-mist">New players of every level welcome. Season 2 starts June 2027.</p>
+              <p className="mt-4 max-w-[480px] text-[17px] leading-relaxed text-mist">New players of every level welcome.</p>
             </div>
             <Link to="/join" className="flex min-h-14 items-center justify-center gap-3 rounded-full bg-red px-8 text-[17px] font-extrabold text-white no-underline hover:bg-red-dark">
               Join GJ Lions <ArrowIcon />

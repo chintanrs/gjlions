@@ -23,8 +23,9 @@ function LockIcon() {
 
 function NoticeBar() {
   const { data } = useSettings()
-  const show = !data || data.notice_on !== 'false'
-  const text = data?.notice ?? 'Season 2 starts June 2027'
+  // Off unless switched on in Admin → Site notice
+  const show = data?.notice_on === 'true'
+  const text = data?.notice?.trim()
   if (!show || !text) return null
   return (
     <div className="bg-red text-white">

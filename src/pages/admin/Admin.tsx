@@ -82,7 +82,7 @@ function Login({ recovery }: { recovery: boolean }) {
                 {mode === 'login' ? 'Forgot password? Email me a reset link' : 'Back to log in'}
               </button>
             )}
-            <p className="border-t border-navy-2 pt-4 text-[13px] leading-relaxed text-muted">Only the club admin account can log in. There's no sign-up.</p>
+            <p className="border-t border-navy-2 pt-4 text-[13px] leading-relaxed text-muted">Welcome to the Lions' Admin Portal.</p>
           </form>
         </div>
       </Container>

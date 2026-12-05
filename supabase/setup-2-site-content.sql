@@ -14,8 +14,8 @@ create trigger site_settings_touch before update on public.site_settings
   for each row execute function public.touch_updated_at();
 
 insert into public.site_settings (key, value) values
-  ('notice',      'Season 2 starts June 2027'),
-  ('notice_on',   'true'),
+  ('notice',      ''),
+  ('notice_on',   'false'),
   ('contact_email','gjlionscc@gmail.com')
 on conflict (key) do nothing;
 
@@ -57,7 +57,7 @@ create trigger sponsors_touch before update on public.sponsors
 
 insert into public.sponsors (name, logo_path, website_url, sort_order) values
   ('Pure Alignment Chiropractic', 'assets/images/sponsors/s1.png', 'https://purealignmentchiropractic.ca/', 1),
-  ('Sanju Patel',                 'assets/images/sponsors/s2.png', null,                                   2),
+  ('Sanju Patel Realtor',         'assets/images/sponsors/s2.png', null,                                   2),
   ('SayHome Canada',              'assets/images/sponsors/s3.png', 'https://sayhomecanada.com/',           3),
   ('Swarabhyaasa',                'assets/images/sponsors/s4.png', null,                                   4)
 on conflict (logo_path) do nothing;

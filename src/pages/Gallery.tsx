@@ -48,7 +48,7 @@ export default function Gallery() {
           ) : !data?.length ? (
             <section className="rounded-[20px] border-[1.5px] border-dashed border-line p-10 text-center">
               <p className="display text-[40px]">Photos coming soon</p>
-              <p className="mt-2 text-mist">Match photos and videos from the 2026 season will be here shortly.</p>
+              <p className="mt-2 text-mist">Match photos and videos will be here shortly.</p>
             </section>
           ) : (
             <>

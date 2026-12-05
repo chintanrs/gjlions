@@ -103,7 +103,7 @@ export async function loadPlayers(): Promise<Player[]> {
 
 const FALLBACK_SPONSORS: Sponsor[] = [
   { id: 's1', name: 'Pure Alignment Chiropractic', logo_path: 'assets/images/sponsors/s1.png', website_url: 'https://purealignmentchiropractic.ca/', sort_order: 1, active: true },
-  { id: 's2', name: 'Sanju Patel', logo_path: 'assets/images/sponsors/s2.png', website_url: null, sort_order: 2, active: true },
+  { id: 's2', name: 'Sanju Patel Realtor', logo_path: 'assets/images/sponsors/s2.png', website_url: null, sort_order: 2, active: true },
   { id: 's3', name: 'SayHome Canada', logo_path: 'assets/images/sponsors/s3.png', website_url: 'https://sayhomecanada.com/', sort_order: 3, active: true },
   { id: 's4', name: 'Swarabhyaasa', logo_path: 'assets/images/sponsors/s4.png', website_url: null, sort_order: 4, active: true },
 ]
@@ -130,8 +130,8 @@ export const loadFixtures = () =>
 export const loadSettings = () =>
   once('settings', async () => {
     const rows = await fromTable<{ key: string; value: string }>('site_settings', 'key', [
-      { key: 'notice', value: 'Season 2 starts June 2027' },
-      { key: 'notice_on', value: 'true' },
+      { key: 'notice', value: '' },
+      { key: 'notice_on', value: 'false' },
     ])
     return Object.fromEntries(rows.map((r) => [r.key, r.value])) as Record<string, string> & { notice?: string; notice_on?: string }
   })

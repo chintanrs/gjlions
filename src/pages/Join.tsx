@@ -62,7 +62,7 @@ export default function Join() {
               <section className="flex flex-col gap-5 rounded-[20px] bg-navy p-7 sm:p-10">
                 <h2 className="display text-[48px] sm:text-[56px]">Play for us</h2>
                 <p className="text-[17px] leading-relaxed text-mist">
-                  We're a young club that played its first full season in 2026. We're building the squad for Season 2, starting June 2027. Batters, bowlers, keepers, all-rounders: every level is welcome.
+                  We're a young club that played its first full season in 2026. We're building the squad for the new season. Batters, bowlers, keepers, all-rounders: every level is welcome.
                 </p>
                 {!open && state !== 'sent' && (
                   <button type="button" onClick={() => setOpen(true)} aria-expanded={open} aria-controls="join-form" className="mt-1 min-h-14 self-start rounded-full bg-red px-12 text-lg font-extrabold text-white hover:bg-red-dark">

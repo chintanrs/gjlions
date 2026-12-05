@@ -94,8 +94,7 @@ export default function Matches() {
           ) : (
             <Reveal>
               <section className="flex flex-col gap-2 rounded-[20px] border-[1.5px] border-gold p-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8 sm:p-8">
-                <p className="eyebrow text-gold">No fixtures yet</p>
-                <p className="display flex-1 text-[34px] sm:text-[40px]">Season 2 starts June 2027</p>
+                <p className="display flex-1 text-[34px] sm:text-[40px]">New Season starts in spring 2027</p>
                 <p className="text-mist">Games show here as soon as they're announced.</p>
               </section>
             </Reveal>
