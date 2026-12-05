@@ -3,7 +3,7 @@ import { NumberTicker } from '@/components/magicui/number-ticker'
 import { HyperText } from '@/components/magicui/hyper-text'
 import { Top } from '@/components/Layout'
 import { ArrowIcon, Avatar, Container, Headline, Reveal, SectionTitle } from '@/components/ui'
-import { fmtDate, useFixtures, useMatches, usePlayers, useStats, type Player } from '@/lib/data'
+import { fmtDate, useFixtures, useMatches, usePlayers, type Player } from '@/lib/data'
 import { ResultCard } from './Matches'
 
 type Cat = { label: string; get: (p: Player) => number | null; unit: string; ok?: (p: Player) => boolean; low?: boolean; decimals?: number }
@@ -35,11 +35,9 @@ function seasonLeaders(players: Player[]) {
 }
 
 export default function Home() {
-  const { data: stats } = useStats()
   const { data: players } = usePlayers()
   const { data: matches } = useMatches()
   const { data: fixtures } = useFixtures()
-  const rec = stats?.teams.all.record
   const next = fixtures?.[0]
 
   const leaders = players ? seasonLeaders(players) : []
@@ -49,14 +47,9 @@ export default function Home() {
       <Top>
         <Container className="pb-14 pt-4 sm:pb-20 sm:pt-10">
           <div className="max-w-[74%] sm:max-w-[80%]">
-            <p className="eyebrow text-red-dark">GJ Lions Cricket Club · Season 1 · 2026</p>
-            <Headline lines={['Built in', 'one season.']} className="mt-3 text-[68px] tracking-[-1px] sm:text-[120px] lg:text-[168px]" />
-            <p className="mt-6 max-w-[480px] text-[17px] font-medium leading-relaxed sm:text-[19px]">
-              <b className="font-extrabold">
-                <NumberTicker value={rec?.matches ?? 35} /> matches
-              </b>
-              , one squad, zero excuses. Season 2 starts June 2027.
-            </p>
+            <p className="eyebrow text-red-dark">Built on passion. United by cricket.</p>
+            <Headline lines={['One club.', 'One pride.', 'One game.']} className="mt-3 text-[64px] tracking-[-1px] sm:text-[112px] lg:text-[140px]" />
+            <p className="mt-6 text-[17px] font-extrabold uppercase tracking-[0.12em] sm:text-[19px]">GJ Lions Cricket Club · EST. 2026</p>
           </div>
         </Container>
       </Top>
