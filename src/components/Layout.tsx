@@ -108,8 +108,9 @@ export function PageHero({ eyebrow, lines, children }: { eyebrow: string; lines:
 }
 
 export function Top({ children }: { children: ReactNode }) {
+  // Same cream height on every page as on the home page (430 / 550 / 625 px)
   return (
-    <section className="relative overflow-hidden bg-cream text-navy-deep">
+    <section className="relative min-h-[430px] overflow-hidden bg-cream text-navy-deep sm:min-h-[550px] lg:min-h-[625px]">
       <Stripes />
       <div className="relative">
         <Header />
