@@ -8,3 +8,11 @@ GJ Lions CC (team 13942355) and the club's former name, GJ Titans (team 13257354
 - `stats.json` has three scopes per player: `all` (club total), `lions` and `titans`.
 
 To rebuild after a new extract: `python3 tools/build_data.py tools/raw`
+
+## Match-by-match lines (player form, charts, milestones)
+
+`raw/player_matches_raw.txt` holds one line per player per match:
+`mid~pid~batInn~pos~runs~balls~4s~6s~out~bowlInn~balls~runs~wkts~maidens~ct~st~ro`
+(`out` = NO, C, B, LBW, ST, RO, HW, RT, O or DNB). The weekly update appends the new
+matches' lines; `build_data.py` turns them into `public/data/player-matches.json`.
+Season fielding totals still come from `players_raw.txt`.

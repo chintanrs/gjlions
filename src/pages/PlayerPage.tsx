@@ -3,7 +3,8 @@ import { NumberTicker } from '@/components/magicui/number-ticker'
 import { HyperText } from '@/components/magicui/hyper-text'
 import { Top } from '@/components/Layout'
 import { Avatar, Container, ExternalIcon, Loading, Reveal, SectionTitle } from '@/components/ui'
-import { usePlayers } from '@/lib/data'
+import { useMatches, usePlayerMatches, usePlayers } from '@/lib/data'
+import PlayerInsights from '@/components/PlayerInsights'
 import { Badges, roleLabel } from './Squad'
 import NotFound from './NotFound'
 
@@ -35,6 +36,8 @@ const tidyStyle = (s: string | null) =>
 export default function PlayerPage() {
   const { slug } = useParams()
   const { data: players } = usePlayers()
+  const { data: allPm } = usePlayerMatches()
+  const { data: matches } = useMatches()
   if (!players)
     return (
       <>
@@ -74,11 +77,16 @@ export default function PlayerPage() {
                 <p className="text-muted">
                   2026 season · <NumberTicker value={s.matches} /> matches
                 </p>
-                {p.cricheroesUrl && (
-                  <a href={p.cricheroesUrl} target="_blank" rel="noreferrer" className="flex min-h-11 items-center gap-1 font-extrabold text-red-soft hover:text-cream">
-                    View on CricHeroes <ExternalIcon />
-                  </a>
-                )}
+                <div className="flex flex-wrap items-center gap-x-6">
+                  <Link to={`/compare?a=${p.slug}`} className="flex min-h-11 items-center gap-1 font-extrabold text-red-soft no-underline hover:text-cream">
+                    Compare with another player →
+                  </Link>
+                  {p.cricheroesUrl && (
+                    <a href={p.cricheroesUrl} target="_blank" rel="noreferrer" className="flex min-h-11 items-center gap-1 font-extrabold text-red-soft hover:text-cream">
+                      View on CricHeroes <ExternalIcon />
+                    </a>
+                  )}
+                </div>
               </div>
               <div className="mt-6 flex flex-wrap gap-4">
                 <Block
@@ -117,6 +125,9 @@ export default function PlayerPage() {
                   ]}
                 />
               </div>
+              {allPm && matches && p.cricheroes_id && allPm[String(p.cricheroes_id)]?.length ? (
+                <PlayerInsights pm={allPm[String(p.cricheroes_id)]} matches={matches} first={first} catches={s.fielding.catches} />
+              ) : null}
             </>
           ) : (
             <p className="rounded-[20px] bg-navy p-8 text-mist">No matches yet. Stats show here after {first}'s first game.</p>

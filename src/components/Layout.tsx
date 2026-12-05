@@ -1,8 +1,8 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
-import { useSettings, useSponsors, sponsorLogo } from '@/lib/data'
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL, useSettings, useSponsors, sponsorLogo } from '@/lib/data'
 import { asset, cn } from '@/lib/utils'
-import { Container, Headline, Stripes } from './ui'
+import { Container, Headline, InstagramIcon, Stripes } from './ui'
 
 const NAV = [
   { to: '/squad', label: 'Squad' },
@@ -57,6 +57,9 @@ function Header() {
               {n.label}
             </NavLink>
           ))}
+          <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" aria-label={`GJ Lions on Instagram (${INSTAGRAM_HANDLE})`} className="flex h-11 w-11 items-center justify-center rounded-full text-navy-deep hover:bg-navy hover:text-cream">
+            <InstagramIcon size={22} />
+          </a>
           <NavLink to="/join" className={({ isActive }) => cn('rounded-full px-5 py-3 text-white no-underline', isActive ? 'bg-navy' : 'bg-red hover:bg-red-dark')}>
             Join us
           </NavLink>
@@ -86,6 +89,9 @@ function Header() {
           <Link to="/join" className="mt-8 flex min-h-14 items-center justify-center rounded-full bg-red text-lg font-extrabold text-white no-underline">
             Join us
           </Link>
+          <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" className="mt-3 flex min-h-14 items-center justify-center gap-2.5 rounded-full border-[1.5px] border-line-2 text-lg font-extrabold text-cream no-underline">
+            <InstagramIcon size={22} /> Follow {INSTAGRAM_HANDLE}
+          </a>
         </div>
       )}
     </header>
@@ -142,6 +148,10 @@ function Footer() {
         <div className="flex flex-wrap items-center gap-4 text-sm text-muted">
           <img src={asset('images/logo-full.png')} alt="" className="h-14 w-auto" />
           <span>GJ Lions Cricket Club</span>
+          <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" className="flex min-h-10 items-center gap-2 rounded-full border-[1.5px] border-line-2 px-4 text-xs font-extrabold tracking-wider text-cream no-underline hover:border-cream">
+            <InstagramIcon size={16} />
+            {INSTAGRAM_HANDLE}
+          </a>
           <Link
             to="/admin"
             className="flex min-h-10 items-center gap-1.5 rounded-full border-[1.5px] border-line-2 px-4 text-xs font-extrabold uppercase tracking-wider text-cream no-underline hover:border-cream"

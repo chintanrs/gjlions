@@ -120,6 +120,34 @@ def players():
     return sorted(by.values(), key=lambda p: (not p['inSquad'], -p['stats']['all']['batting']['runs']))
 
 
+def player_matches(ms):
+    """Match-by-match batting and bowling lines per player (completed matches only), newest first.
+    Source: raw/player_matches_raw.txt, one line per player per match:
+    mid~pid~batInn~pos~runs~balls~4s~6s~out~bowlInn~balls~runs~wkts~maidens~ct~st~ro
+    out = NO (not out), C, B, LBW, ST, RO, HW, RT (retired), O (other), DNB (did not bat)."""
+    path = RAW / 'player_matches_raw.txt'
+    if not path.exists():
+        return {}
+    by_id = {str(m['id']): m for m in ms}
+    out = {}
+    for line in path.read_text().splitlines():
+        if not line or line.startswith('#'):
+            continue
+        mid, pid, bi, pos, r, b, f4, s6, how, wi, bb, br, w, md, ct, st, ro = line.split('~')
+        m = by_id.get(mid)
+        if not m or m['status'] == 'no-result':
+            continue
+        e = {'m': int(mid), 'd': m['date'][:10], 'opp': m['opponent'], 'res': m['status'][0].upper()}
+        if how != 'DNB':
+            e['bat'] = {'pos': int(pos), 'r': int(r), 'b': int(b), '4s': int(f4), '6s': int(s6), 'out': how}
+        if wi:
+            e['bowl'] = {'b': int(bb), 'r': int(br), 'w': int(w), 'm': int(md)}
+        out.setdefault(pid, []).append(e)
+    for v in out.values():
+        v.sort(key=lambda e: e['d'], reverse=True)
+    return out
+
+
 def main():
     ms = matches()
     ps = players()
@@ -139,6 +167,9 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'matches.json').write_text(json.dumps({'updated': now, 'items': ms}, indent=2, ensure_ascii=False) + '\n')
     (OUT / 'stats.json').write_text(json.dumps(stats, indent=2, ensure_ascii=False) + '\n')
+    pm = player_matches(ms)
+    (OUT / 'player-matches.json').write_text(json.dumps({'updated': now, 'players': pm}, separators=(',', ':'), ensure_ascii=False) + '\n')
+    print(sum(len(v) for v in pm.values()), 'player-match lines for', len(pm), 'players')
     for k, t in stats['teams'].items():
         print(k, t['record'])
     print(len(ms), 'matches,', len(ps), 'players,', sum(p['inSquad'] for p in ps), 'in squad')

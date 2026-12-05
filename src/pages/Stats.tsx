@@ -85,7 +85,12 @@ export default function Stats() {
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">
-          <p className="text-muted">Current squad · 2026 season</p>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-muted">Current squad · 2026 season</p>
+            <Link to="/compare" className="flex min-h-11 items-center gap-2 rounded-full border-[1.5px] border-line-2 px-5 font-extrabold text-cream no-underline hover:border-cream">
+              Compare two players →
+            </Link>
+          </div>
           {!data ? (
             <Loading />
           ) : (

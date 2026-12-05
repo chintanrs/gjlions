@@ -17,6 +17,7 @@ import Stats from '@/pages/Stats'
 import Gallery from '@/pages/Gallery'
 import Sponsors from '@/pages/Sponsors'
 import Join from '@/pages/Join'
+import Compare from '@/pages/Compare'
 import NotFound from '@/pages/NotFound'
 
 const Admin = lazy(() => import('@/pages/admin/Admin'))
@@ -45,6 +46,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="gallery" element={<Gallery />} />
           <Route path="sponsors" element={<Sponsors />} />
           <Route path="join" element={<Join />} />
+          <Route path="compare" element={<Compare />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

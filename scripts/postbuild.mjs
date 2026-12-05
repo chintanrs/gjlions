@@ -7,7 +7,7 @@ import { join } from 'node:path'
 const dist = 'dist'
 if (process.env.VITE_HASH) process.exit(0) // preview build: single page, nothing to do
 const index = join(dist, 'index.html')
-const routes = ['squad', 'matches', 'stats', 'gallery', 'sponsors', 'join', 'admin']
+const routes = ['squad', 'matches', 'stats', 'gallery', 'sponsors', 'join', 'compare', 'admin']
 const slug = (s) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 for (const p of JSON.parse(readFileSync('src/data/squad-fallback.json', 'utf8'))) routes.push(`squad/${slug(p.name)}`)
 for (const r of routes) {

@@ -10,6 +10,11 @@ export const MEDIA_BUCKET = 'site-media'
 // Web3Forms access key for the Join form (public by design). Empty = form falls back to email.
 export const WEB3FORMS_KEY = ''
 export const CLUB_EMAIL = 'gjlionscc@gmail.com'
+export const INSTAGRAM_URL = 'https://www.instagram.com/gjlionscc/'
+export const INSTAGRAM_HANDLE = '@gjlionscc'
+// Behold JSON feed URL for the Gallery's "Latest from Instagram" (https://behold.so, free plan: 6 newest posts).
+// Empty = the Gallery shows a "Follow us on Instagram" card instead.
+export const INSTAGRAM_FEED_URL = ''
 
 
 export const publicUrl = (bucket: string, path: string | null | undefined) =>
@@ -135,6 +140,13 @@ export const loadSettings = () =>
     ])
     return Object.fromEntries(rows.map((r) => [r.key, r.value])) as Record<string, string> & { notice?: string; notice_on?: string }
   })
+
+export interface PMBat { pos: number; r: number; b: number; '4s': number; '6s': number; out: string }
+export interface PMBowl { b: number; r: number; w: number; m: number }
+export interface PlayerMatch { m: number; d: string; opp: string; res: 'W' | 'L'; bat?: PMBat; bowl?: PMBowl }
+export const loadPlayerMatches = () =>
+  once('pm', () => getJSON<{ updated: string; players: Record<string, PlayerMatch[]> }>('data/player-matches.json').then((j) => j.players))
+export const usePlayerMatches = () => useLoad('h-pm', loadPlayerMatches)
 
 export const useStats = () => useLoad('h-stats', loadStats)
 export const useMatches = () => useLoad('h-matches', loadMatches)

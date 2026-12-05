@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { PageHero, Top } from '@/components/Layout'
-import { Container, Loading, Pill, Reveal } from '@/components/ui'
-import { MEDIA_BUCKET, fmtDate, publicUrl, useGallery, youtubeId, type GalleryItem } from '@/lib/data'
+import { Container, ExternalIcon, InstagramIcon, Loading, Pill, Reveal, SectionTitle } from '@/components/ui'
+import { INSTAGRAM_FEED_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, MEDIA_BUCKET, fmtDate, publicUrl, useGallery, youtubeId, type GalleryItem } from '@/lib/data'
 
 function Lightbox({ item, onClose }: { item: GalleryItem; onClose: () => void }) {
   useEffect(() => {
@@ -30,6 +30,63 @@ function Lightbox({ item, onClose }: { item: GalleryItem; onClose: () => void })
   )
 }
 
+interface IgPost { id: string; permalink: string; mediaType: string; mediaUrl?: string; thumbnailUrl?: string; prunedCaption?: string; caption?: string; timestamp?: string; sizes?: { medium?: { mediaUrl: string } } }
+
+/** "Latest from Instagram": newest posts from a Behold JSON feed; a follow card when there's no feed (or it's paused). */
+function InstagramSection() {
+  const [posts, setPosts] = useState<IgPost[] | null>(null)
+  useEffect(() => {
+    if (!INSTAGRAM_FEED_URL) return setPosts([])
+    fetch(INSTAGRAM_FEED_URL)
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((j) => setPosts(Array.isArray(j) ? j : j.posts ?? []))
+      .catch(() => setPosts([]))
+  }, [])
+  const follow = (
+    <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-red px-6 font-extrabold text-white no-underline hover:bg-red-dark">
+      <InstagramIcon size={20} /> Follow {INSTAGRAM_HANDLE}
+    </a>
+  )
+  return (
+    <section>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <SectionTitle>Latest from Instagram</SectionTitle>
+        {posts && posts.length > 0 && follow}
+      </div>
+      {posts === null ? (
+        <Loading />
+      ) : posts.length === 0 ? (
+        <div className="mt-6 flex flex-col items-start gap-4 rounded-[20px] bg-navy p-7 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <p className="text-[17px] text-mist">Match-day photos, results and club news, posted on Instagram.</p>
+          {follow}
+        </div>
+      ) : (
+        <div className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3">
+          {posts.slice(0, 6).map((p, i) => {
+            const src = p.sizes?.medium?.mediaUrl ?? (p.mediaType === 'VIDEO' ? p.thumbnailUrl : p.mediaUrl)
+            const cap = p.prunedCaption ?? p.caption ?? ''
+            return (
+              <Reveal key={p.id} delay={(i % 3) * 0.05}>
+                <a href={p.permalink} target="_blank" rel="noreferrer" className="group relative block aspect-square overflow-hidden rounded-2xl bg-navy-2" aria-label={`Open on Instagram${cap ? `: ${cap.slice(0, 80)}` : ''}`}>
+                  {src && <img src={src} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />}
+                  {p.mediaType === 'VIDEO' && (
+                    <span aria-hidden="true" className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-navy-deep/80">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z" /></svg>
+                    </span>
+                  )}
+                  <span className="absolute inset-x-0 bottom-0 flex items-center gap-1.5 bg-gradient-to-t from-navy-deep/90 to-transparent p-3 pt-10 text-[13px] font-bold text-cream opacity-0 transition-opacity group-hover:opacity-100">
+                    <InstagramIcon size={14} /> View on Instagram <ExternalIcon />
+                  </span>
+                </a>
+              </Reveal>
+            )
+          })}
+        </div>
+      )}
+    </section>
+  )
+}
+
 export default function Gallery() {
   const { data, loading } = useGallery()
   const [show, setShow] = useState<'all' | 'photo' | 'video'>('all')
@@ -42,7 +99,8 @@ export default function Gallery() {
         <PageHero eyebrow="Gallery" lines={['From the', 'field.']} />
       </Top>
       <main id="main">
-        <Container className="pt-10 sm:pt-14">
+        <Container className="flex flex-col gap-16 pt-10 sm:pt-14">
+          <InstagramSection />
           {loading ? (
             <Loading />
           ) : !data?.length ? (
@@ -51,8 +109,9 @@ export default function Gallery() {
               <p className="mt-2 text-mist">Match photos and videos will be here shortly.</p>
             </section>
           ) : (
-            <>
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <section>
+              <SectionTitle>From the club</SectionTitle>
+              <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-muted">Tap a photo to see it full size.</p>
                 <div role="group" aria-label="Show" className="flex gap-2">
                   {(['all', 'photo', 'video'] as const).map((k) => (
@@ -87,7 +146,7 @@ export default function Gallery() {
                   )
                 })}
               </div>
-            </>
+            </section>
           )}
         </Container>
       </main>
