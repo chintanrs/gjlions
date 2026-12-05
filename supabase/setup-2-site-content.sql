@@ -57,9 +57,9 @@ create trigger sponsors_touch before update on public.sponsors
 
 insert into public.sponsors (name, logo_path, website_url, sort_order) values
   ('Pure Alignment Chiropractic', 'assets/images/sponsors/s1.png', 'https://purealignmentchiropractic.ca/', 1),
-  (null,                          'assets/images/sponsors/s2.png', null,                                   2),
+  ('Sanju Patel',                 'assets/images/sponsors/s2.png', null,                                   2),
   ('SayHome Canada',              'assets/images/sponsors/s3.png', 'https://sayhomecanada.com/',           3),
-  (null,                          'assets/images/sponsors/s4.png', null,                                   4)
+  ('Swarabhyaasa',                'assets/images/sponsors/s4.png', null,                                   4)
 on conflict (logo_path) do nothing;
 
 -- 4. Fixtures (upcoming games; results still come from CricHeroes) -----------
