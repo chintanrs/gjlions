@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
-import { INSTAGRAM_HANDLE, INSTAGRAM_URL, useSettings, useSponsors, sponsorLogo } from '@/lib/data'
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL, useSettings, useSponsors, sponsorLogo, type Sponsor } from '@/lib/data'
 import { asset, cn } from '@/lib/utils'
 import { Container, Headline, InstagramIcon, Stripes } from './ui'
 
@@ -126,25 +126,68 @@ export function Top({ children }: { children: ReactNode }) {
   )
 }
 
+/** Logos as see-through images where we have them, so they sit straight on the cream strip */
+const tickerLogo = (p: string) => {
+  const m = p.match(/^assets\/images\/sponsors\/(s\d)\.png$/)
+  return m ? asset(`images/sponsors/${m[1]}-clear.png`) : sponsorLogo(p)
+}
+// wide wordmarks sit lower, round and stacked logos a little taller, so they look the same size
+const LOGO_SCALE: Record<string, number> = { s1: 1, s2: 1.45, s3: 0.85, s4: 1.4 }
+
+function SponsorTicker({ sponsors }: { sponsors: Sponsor[] }) {
+  const item = (s: Sponsor, key: string, hidden = false) => {
+    const k = s.logo_path.match(/(s\d)\.png$/)?.[1] ?? ''
+    const scale = LOGO_SCALE[k] ?? 1.15
+    const img = (
+      <img
+        src={tickerLogo(s.logo_path)}
+        alt={hidden ? '' : `${s.name ?? 'Sponsor'} logo`}
+        className="block w-auto max-w-[120px] object-contain sm:max-w-[150px]"
+        style={{ height: `calc(var(--logo-h) * ${scale})` }}
+        loading="lazy"
+      />
+    )
+    const cls = 'flex shrink-0 items-center rounded-md'
+    const a11y = hidden ? { tabIndex: -1, 'aria-hidden': true as const } : {}
+    return s.website_url ? (
+      <a key={key} href={s.website_url} target="_blank" rel="noreferrer" className={cls} {...a11y}>{img}</a>
+    ) : (
+      <Link key={key} to="/sponsors" className={cls} {...a11y}>{img}</Link>
+    )
+  }
+  // repeat so one half is always wider than the screen, then slide by exactly half
+  const reps = Math.max(2, Math.ceil(8 / sponsors.length))
+  const half = Array.from({ length: reps }, (_, r) => sponsors.map((s) => ({ s, r }))).flat()
+  return (
+    <div className="ticker relative mt-3 overflow-hidden rounded-full bg-cream py-1.5 [--logo-h:17px] sm:py-2 sm:[--logo-h:21px]">
+      <div className="ticker-track flex w-max items-center" style={{ ['--ticker-dur' as string]: `${half.length * 4}s` }}>
+        {[0, 1].map((h) => (
+          <div key={h} className="flex items-center gap-10 pr-10 sm:gap-14 sm:pr-14" aria-hidden={h === 1 || undefined}>
+            {half.map(({ s, r }) => item(s, `${h}-${r}-${s.id}`, h === 1 || r > 0))}
+          </div>
+        ))}
+      </div>
+      <div className="ticker-static flex-wrap items-center justify-center gap-x-8 gap-y-2 px-5">
+        {sponsors.map((s) => item(s, `st-${s.id}`))}
+      </div>
+      <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-cream to-transparent sm:w-12" />
+      <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-cream to-transparent sm:w-12" />
+    </div>
+  )
+}
+
 function Footer() {
   const { data: sponsors } = useSponsors()
+  const onSponsorsPage = useLocation().pathname.replace(/\/$/, '') === '/sponsors'
   return (
     <footer className="mt-20 border-t border-navy-2 sm:mt-28">
       <Container className="flex flex-col gap-8 py-10 sm:py-12">
-        <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
-          <p className="eyebrow mr-3 text-muted">Powering the pride</p>
-          <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
-            {(sponsors ?? []).map((s) => {
-              const img = <img src={sponsorLogo(s.logo_path)} alt={`${s.name ?? 'Sponsor'} logo`} className="max-h-full max-w-full object-contain" loading="lazy" />
-              const cls = 'flex h-[72px] items-center justify-center rounded-xl bg-white p-2 sm:w-[150px]'
-              return s.website_url ? (
-                <a key={s.id} href={s.website_url} target="_blank" rel="noreferrer" className={cls}>{img}</a>
-              ) : (
-                <Link key={s.id} to="/sponsors" className={cls}>{img}</Link>
-              )
-            })}
+        {!onSponsorsPage && sponsors && sponsors.length > 0 && (
+          <div>
+            <p className="eyebrow text-[11px] text-muted sm:text-[12px]">Powering the pride</p>
+            <SponsorTicker sponsors={sponsors} />
           </div>
-        </div>
+        )}
         <div className="flex flex-wrap items-center gap-4 text-sm text-muted">
           <img src={asset('images/logo-full.png')} alt="" className="h-14 w-auto" />
           <span>GJ Lions Cricket Club</span>

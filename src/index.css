@@ -55,7 +55,15 @@
   .hero-stripes .stripe { transform: skewX(-8deg); }
 }
 
+/* Footer sponsor ticker: two identical halves slide left forever; pauses on hover */
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-track { animation: ticker var(--ticker-dur, 30s) linear infinite; }
+.ticker:hover .ticker-track, .ticker:focus-within .ticker-track { animation-play-state: paused; }
+.ticker-static { display: none; }
+
 @media (prefers-reduced-motion: reduce) {
+  .ticker-track { display: none; }
+  .ticker-static { display: flex; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
