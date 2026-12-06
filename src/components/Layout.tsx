@@ -4,6 +4,7 @@ import { INSTAGRAM_HANDLE, INSTAGRAM_URL, useSettings, useSponsors, sponsorLogo,
 import { asset, cn } from '@/lib/utils'
 import { Container, Headline, InstagramIcon, Stripes } from './ui'
 import { InstallApp } from './InstallApp'
+import { BrandReveal } from './BrandReveal'
 
 const NAV = [
   { to: '/squad', label: 'Squad' },
@@ -50,7 +51,7 @@ function Header() {
     <header className="relative z-20">
       <Container className="flex items-center justify-between gap-4 py-3 sm:py-4 lg:pr-[270px]">
         <Link to="/" aria-label="GJ Lions home" className="shrink-0">
-          <img src={asset('images/logo-full.png')} alt="GJ Lions Cricket Club logo" className="h-[76px] w-auto sm:h-[92px] lg:h-[104px]" />
+          <img data-brand-logo src={asset('images/logo-full.png')} alt="GJ Lions Cricket Club logo" className="h-[76px] w-auto sm:h-[92px] lg:h-[104px]" />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-7 text-[15px] font-bold lg:flex">
           {NAV.map((n) => (
@@ -234,6 +235,7 @@ export function Layout() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-cream focus:px-4 focus:py-2 focus:text-navy-deep">
         Skip to content
       </a>
+      <BrandReveal />
       <NoticeBar />
       <Outlet />
       <Footer />
