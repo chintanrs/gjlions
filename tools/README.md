@@ -16,3 +16,10 @@ To rebuild after a new extract: `python3 tools/build_data.py tools/raw`
 (`out` = NO, C, B, LBW, ST, RO, HW, RT, O or DNB). The weekly update appends the new
 matches' lines; `build_data.py` turns them into `public/data/player-matches.json`.
 Season fielding totals still come from `players_raw.txt`.
+
+## Link previews and app icons
+
+After `build_data.py`, run `python3 tools/make_og.py`. It redraws the WhatsApp/iMessage preview
+images in `public/og/` (one for the club, one per squad player, with the latest numbers) and the
+home-screen app icons. `scripts/postbuild.mjs` then gives every page its own title, description,
+preview image and canonical link, and writes `sitemap.xml`.

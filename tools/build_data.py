@@ -142,6 +142,8 @@ def player_matches(ms):
             e['bat'] = {'pos': int(pos), 'r': int(r), 'b': int(b), '4s': int(f4), '6s': int(s6), 'out': how}
         if wi:
             e['bowl'] = {'b': int(bb), 'r': int(br), 'w': int(w), 'm': int(md)}
+        if int(ct or 0) or int(st or 0):
+            e['ct'] = int(ct or 0) + int(st or 0)  # catches + stumpings (per-match fielding is close, not exact)
         out.setdefault(pid, []).append(e)
     for v in out.values():
         v.sort(key=lambda e: e['d'], reverse=True)

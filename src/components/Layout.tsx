@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL, useSettings, useSponsors, sponsorLogo, type Sponsor } from '@/lib/data'
 import { asset, cn } from '@/lib/utils'
 import { Container, Headline, InstagramIcon, Stripes } from './ui'
+import { InstallApp } from './InstallApp'
 
 const NAV = [
   { to: '/squad', label: 'Squad' },
@@ -202,15 +203,32 @@ function Footer() {
             <LockIcon />
             Admin
           </Link>
+          <InstallApp className="flex min-h-10 items-center gap-1.5 rounded-full border-[1.5px] border-line-2 px-4 text-xs font-extrabold uppercase tracking-wider text-cream hover:border-cream" />
         </div>
       </Container>
     </footer>
   )
 }
 
+const TITLES: Record<string, string> = {
+  '': 'GJ Lions Cricket Club · One club. One pride. One game.',
+  squad: 'Squad · GJ Lions Cricket Club',
+  matches: 'Matches & results · GJ Lions Cricket Club',
+  stats: 'Stats & MVP · GJ Lions Cricket Club',
+  gallery: 'Gallery · GJ Lions Cricket Club',
+  sponsors: 'Sponsors · GJ Lions Cricket Club',
+  join: 'Join the club · GJ Lions Cricket Club',
+  compare: 'Compare players · GJ Lions Cricket Club',
+}
+
 export function Layout() {
   const loc = useLocation()
   useEffect(() => { window.scrollTo(0, 0) }, [loc.pathname])
+  useEffect(() => {
+    const key = loc.pathname.replace(/\/+$/, '').split('/')[1] ?? ''
+    if (key === 'squad' && loc.pathname.split('/').filter(Boolean).length > 1) return // player pages set their own
+    document.title = TITLES[key] ?? 'GJ Lions Cricket Club'
+  }, [loc.pathname])
   return (
     <div className="flex min-h-svh flex-col">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-cream focus:px-4 focus:py-2 focus:text-navy-deep">

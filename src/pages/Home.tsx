@@ -5,6 +5,7 @@ import { Top } from '@/components/Layout'
 import { ArrowIcon, Avatar, Container, Headline, Reveal, SectionTitle } from '@/components/ui'
 import { fmtDate, useFixtures, useMatches, usePlayers, type Player } from '@/lib/data'
 import { ResultCard } from './Matches'
+import { usePotm } from '@/lib/usePotm'
 
 type Cat = { label: string; get: (p: Player) => number | null; unit: string; ok?: (p: Player) => boolean; low?: boolean; decimals?: number }
 const CATS: Cat[] = [
@@ -38,6 +39,7 @@ export default function Home() {
   const { data: players } = usePlayers()
   const { data: matches } = useMatches()
   const { data: fixtures } = useFixtures()
+  const potm = usePotm()
   const next = fixtures?.[0]
 
   const leaders = players ? seasonLeaders(players) : []
@@ -104,7 +106,7 @@ export default function Home() {
             </div>
             <div className="mt-8 grid gap-3 md:grid-cols-2">
               {(matches ?? []).slice(0, 4).map((m) => (
-                <ResultCard key={m.id} m={m} compact />
+                <ResultCard key={m.id} m={m} compact potm={potm.get(m.id)} />
               ))}
             </div>
           </section>

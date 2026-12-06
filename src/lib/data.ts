@@ -143,7 +143,7 @@ export const loadSettings = () =>
 
 export interface PMBat { pos: number; r: number; b: number; '4s': number; '6s': number; out: string }
 export interface PMBowl { b: number; r: number; w: number; m: number }
-export interface PlayerMatch { m: number; d: string; opp: string; res: 'W' | 'L'; bat?: PMBat; bowl?: PMBowl }
+export interface PlayerMatch { m: number; d: string; opp: string; res: 'W' | 'L'; bat?: PMBat; bowl?: PMBowl; ct?: number }
 export const loadPlayerMatches = () =>
   once('pm', () => getJSON<{ updated: string; players: Record<string, PlayerMatch[]> }>('data/player-matches.json').then((j) => j.players))
 export const usePlayerMatches = () => useLoad('h-pm', loadPlayerMatches)

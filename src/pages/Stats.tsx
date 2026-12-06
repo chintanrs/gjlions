@@ -4,18 +4,22 @@ import { NumberTicker } from '@/components/magicui/number-ticker'
 import { HyperText } from '@/components/magicui/hyper-text'
 import { PageHero, Top } from '@/components/Layout'
 import { Avatar, Container, Loading, Reveal, SectionTitle } from '@/components/ui'
-import { usePlayers, type Player } from '@/lib/data'
+import { usePlayerMatches, usePlayers, type Player } from '@/lib/data'
+import { mvpTable, seasonOf, seasonsIn, statLineFrom } from '@/lib/mvp'
+import { usePeople } from '@/lib/usePotm'
+import { SeasonSwitch, seasonLabel, useSeason } from '@/components/Season'
+import { StarIcon } from './Matches'
 import { cn } from '@/lib/utils'
 
 type P = Player & { stats: NonNullable<Player['stats']> }
 
-interface Board { title: string; note: string; get: (p: P) => number | null; filter?: (p: P) => boolean; low?: boolean; decimals?: number }
+interface Board { title: string; note?: string; get: (p: P) => number | null; filter?: (p: P) => boolean; low?: boolean; decimals?: number }
 
 const BOARDS: Board[] = [
-  { title: 'Most runs', note: 'All 2026 matches', get: (p) => p.stats.batting.runs },
-  { title: 'Most wickets', note: 'All 2026 matches', get: (p) => p.stats.bowling.wickets },
+  { title: 'Most runs', get: (p) => p.stats.batting.runs },
+  { title: 'Most wickets', get: (p) => p.stats.bowling.wickets },
   { title: 'Most catches', note: 'Includes catches as keeper', get: (p) => p.stats.fielding.catches },
-  { title: 'Most sixes', note: 'All 2026 matches', get: (p) => p.stats.batting.sixes },
+  { title: 'Most sixes', get: (p) => p.stats.batting.sixes },
   { title: 'Best strike rate', note: 'Min. 100 balls faced', get: (p) => p.stats.batting.strikeRate, filter: (p) => p.stats.batting.balls >= 100, decimals: 1 },
   { title: 'Best economy', note: 'Min. 10 overs bowled', get: (p) => p.stats.bowling.economy, filter: (p) => p.stats.bowling.balls >= 60, low: true, decimals: 2 },
 ]
@@ -29,7 +33,7 @@ function Leaderboard({ b, players }: { b: Board; players: P[] }) {
     <Reveal className="flex-1 basis-[320px]">
       <section className="h-full rounded-[20px] bg-navy p-5 sm:p-7">
         <h2 className="display text-[30px]">{b.title}</h2>
-        <p className="mt-1 text-[13px] text-muted">{b.note}</p>
+        <p className="mt-1 text-[13px] text-muted">{b.note ?? 'Every match this season'}</p>
         <ol className="mt-2">
           {rows.map((p, i) => (
             <li key={p.id} className="border-b border-navy-2 last:border-0">
@@ -51,6 +55,77 @@ function Leaderboard({ b, players }: { b: Board; players: P[] }) {
   )
 }
 
+function MvpBoard({ season }: { season: string }) {
+  const { data: pm } = usePlayerMatches()
+  const people = usePeople()
+  if (!pm) return null
+  const rows = mvpTable(pm, season).filter((r) => people.has(r.pid)).slice(0, 5)
+  if (!rows.length) return null
+  const max = rows[0].pts
+  return (
+    <Reveal>
+      <section className="rounded-[20px] border-[1.5px] border-gold p-5 sm:p-7">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+          <h2 className="display text-[34px] sm:text-[40px]">Season MVP</h2>
+          <p className="text-[13px] text-muted">MVP points from every innings, spell and catch</p>
+        </div>
+        <ol className="mt-3">
+          {rows.map((r, i) => {
+            const who = people.get(r.pid)!
+            const body = (
+              <>
+                <span className="w-5 font-extrabold text-muted">{i + 1}</span>
+                <Avatar name={who.name} photo={who.photo} className="h-10 w-10 shrink-0 rounded-full" textClass="text-[17px]" />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-extrabold">{i === 0 ? <HyperText>{who.name}</HyperText> : who.name}</span>
+                  <span className="mt-1 flex items-center gap-3 text-[12px] text-muted">
+                    {r.potm > 0 && (
+                      <span className="flex items-center gap-1 font-extrabold text-gold"><StarIcon size={12} /> {r.potm} Player of the Match</span>
+                    )}
+                    <span className="hidden sm:inline">{r.matches} matches</span>
+                  </span>
+                  <span aria-hidden="true" className="mt-1.5 flex h-1.5 overflow-hidden rounded-full bg-navy-2" style={{ width: `${Math.max(8, (r.pts / max) * 100)}%` }}>
+                    <span className="bg-red-soft" style={{ flex: Math.max(0, r.bat) }} />
+                    <span className="bg-gold" style={{ flex: Math.max(0, r.bowl) }} />
+                    <span className="bg-mist" style={{ flex: Math.max(0, r.field) }} />
+                  </span>
+                </span>
+                <span className={cn('display shrink-0 tabular-nums', i === 0 ? 'text-[36px] text-red-soft' : 'text-[26px]')}>
+                  {i === 0 ? <NumberTicker value={r.pts} /> : r.pts.toLocaleString('en-CA')}
+                  <span className="sr-only"> points ({r.bat} batting, {r.bowl} bowling, {r.field} fielding)</span>
+                </span>
+              </>
+            )
+            return (
+              <li key={r.pid} className="border-b border-navy-2 last:border-0">
+                {who.slug ? (
+                  <Link to={`/squad/${who.slug}`} className="flex min-h-16 items-center gap-3 py-1 no-underline">{body}</Link>
+                ) : (
+                  <div className="flex min-h-16 items-center gap-3 py-1">{body}</div>
+                )}
+              </li>
+            )
+          })}
+        </ol>
+        <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1 text-[12px] text-mist" aria-hidden="true">
+          <span className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-red-soft" />Batting</span>
+          <span className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-gold" />Bowling</span>
+          <span className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-mist" />Fielding</span>
+        </div>
+        <details className="mt-4 text-[14px] text-mist">
+          <summary className="min-h-11 cursor-pointer content-center font-extrabold text-cream">How MVP points work</summary>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5">
+            <li><b className="text-cream">Batting:</b> 1 per run, +1 per four, +2 per six, +10 for a 30, +20 for a fifty. Strike-rate bonus with 10+ balls: +10 at 175+, +5 at 150+, −5 under 80.</li>
+            <li><b className="text-cream">Bowling:</b> 25 per wicket, +10 for 3 wickets, +25 for 5, +10 per maiden. Economy bonus with 2+ overs: +10 under 6, +5 under 8, −5 at 12+.</li>
+            <li><b className="text-cream">Fielding:</b> 10 per catch or stumping.</li>
+            <li>The Lion with the most points in a game is our <b className="text-cream">Player of the Match</b>.</li>
+          </ul>
+        </details>
+      </section>
+    </Reveal>
+  )
+}
+
 const COLS: { key: string; label: string; get: (p: P) => number | null; fmt?: (p: P) => string }[] = [
   { key: 'm', label: 'Mat', get: (p) => p.stats.matches },
   { key: 'runs', label: 'Runs', get: (p) => p.stats.batting.runs },
@@ -66,7 +141,23 @@ const COLS: { key: string; label: string; get: (p: P) => number | null; fmt?: (p
 
 export default function Stats() {
   const { data } = usePlayers()
-  const players = useMemo(() => (data ?? []).filter((p): p is P => !!p.stats), [data])
+  const { data: pm } = usePlayerMatches()
+  const seasons = useMemo(() => seasonsIn(Object.values(pm ?? {}).flat().map((x) => x.d)), [pm])
+  const [season, setSeason] = useSeason(seasons)
+  // One season so far: the season figures are the CricHeroes totals. With more seasons, a single
+  // season is rebuilt from the match-by-match lines.
+  const perSeason = seasons.length > 1 && season !== 'all'
+  const players = useMemo(
+    () =>
+      (data ?? [])
+        .map((p) => {
+          if (!perSeason) return p
+          const list = (pm?.[String(p.cricheroes_id)] ?? []).filter((x) => seasonOf(x.d) === season)
+          return { ...p, stats: list.length ? statLineFrom(list) : null }
+        })
+        .filter((p): p is P => !!p.stats),
+    [data, pm, perSeason, season]
+  )
   const [sort, setSort] = useState<{ key: string; dir: 1 | -1 }>({ key: 'runs', dir: -1 })
   const [all, setAll] = useState(false)
   const col = COLS.find((c) => c.key === sort.key)!
@@ -81,12 +172,15 @@ export default function Stats() {
   return (
     <>
       <Top>
-        <PageHero eyebrow="2026 season" lines={['The', 'numbers.']} />
+        <PageHero eyebrow={seasons.length ? seasonLabel(season) : 'The season'} lines={['The', 'numbers.']} />
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="text-muted">Current squad · 2026 season</p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+              <p className="text-muted">Current squad · {seasonLabel(season)}</p>
+              <SeasonSwitch seasons={seasons} value={season} onChange={setSeason} />
+            </div>
             <Link to="/compare" className="flex min-h-11 items-center gap-2 rounded-full border-[1.5px] border-line-2 px-5 font-extrabold text-cream no-underline hover:border-cream">
               Compare two players →
             </Link>
@@ -94,11 +188,14 @@ export default function Stats() {
           {!data ? (
             <Loading />
           ) : (
-            <div className="mt-6 flex flex-wrap gap-4">
+            <>
+            <div className="mt-6"><MvpBoard season={season} /></div>
+            <div className="mt-4 flex flex-wrap gap-4">
               {BOARDS.map((b) => (
-                <Leaderboard key={b.title} b={b} players={players} />
+                <Leaderboard key={b.title + season} b={b} players={players} />
               ))}
             </div>
+            </>
           )}
 
           <section className="mt-16">

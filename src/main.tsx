@@ -53,3 +53,8 @@ createRoot(document.getElementById('root')!).render(
     </Router>
   </StrictMode>
 )
+
+// Lets visitors add the site to their phone's home screen and still see the last results without signal.
+if (import.meta.env.PROD && !import.meta.env.VITE_HASH && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('/sw.js').catch(() => undefined) })
+}

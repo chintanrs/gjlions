@@ -7,6 +7,10 @@ import { useMatches, usePlayerMatches, usePlayers } from '@/lib/data'
 import PlayerInsights from '@/components/PlayerInsights'
 import { Badges, roleLabel } from './Squad'
 import NotFound from './NotFound'
+import { useEffect, useMemo } from 'react'
+import { mvpTable } from '@/lib/mvp'
+import { ShareCardButton } from '@/components/ShareCard'
+import { StarIcon } from './Matches'
 
 function Block({ title, lead, leadLabel, rows, decimals = 0 }: { title: string; lead: number; leadLabel: string; rows: [string, string | number | null][]; decimals?: number }) {
   return (
@@ -38,6 +42,21 @@ export default function PlayerPage() {
   const { data: players } = usePlayers()
   const { data: allPm } = usePlayerMatches()
   const { data: matches } = useMatches()
+  const cid = players?.find((x) => x.slug === slug)?.cricheroes_id
+  const mvp = useMemo(() => {
+    if (!allPm || !cid) return null
+    const table = mvpTable(allPm, 'all')
+    const i = table.findIndex((r) => r.pid === String(cid))
+    return i < 0 ? null : { ...table[i], rank: i + 1 }
+  }, [allPm, cid])
+  const p0 = players?.find((x) => x.slug === slug)
+  const extras = useMemo(
+    () => ({ season: '2026', potm: mvp?.potm ?? 0, mvp: mvp?.pts ?? null, mvpRank: mvp?.rank ?? null, role: p0 ? roleLabel(p0.role) : '' }),
+    [mvp, p0]
+  )
+  useEffect(() => {
+    if (p0) document.title = `${p0.name} · GJ Lions Cricket Club`
+  }, [p0])
   if (!players)
     return (
       <>
@@ -77,7 +96,8 @@ export default function PlayerPage() {
                 <p className="text-muted">
                   2026 season · <NumberTicker value={s.matches} /> matches
                 </p>
-                <div className="flex flex-wrap items-center gap-x-6">
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+                  <ShareCardButton player={p} extras={extras} />
                   <Link to={`/compare?a=${p.slug}`} className="flex min-h-11 items-center gap-1 font-extrabold text-red-soft no-underline hover:text-cream">
                     Compare with another player →
                   </Link>
@@ -88,7 +108,24 @@ export default function PlayerPage() {
                   )}
                 </div>
               </div>
-              <div className="mt-6 flex flex-wrap gap-4">
+              {mvp && (
+                <Reveal>
+                  <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3 rounded-[20px] border-[1.5px] border-gold px-5 py-4 sm:px-7">
+                    <p className="flex items-baseline gap-2.5">
+                      <span className="display text-[44px] text-gold"><NumberTicker value={mvp.pts} /></span>
+                      <span className="font-bold text-mist">MVP points{mvp.rank <= 3 ? ` · #${mvp.rank} in the club` : ''}</span>
+                    </p>
+                    {mvp.potm > 0 && (
+                      <p className="flex items-center gap-2 font-extrabold text-cream">
+                        <span className="text-gold"><StarIcon size={18} /></span>
+                        {mvp.potm}× Player of the Match
+                      </p>
+                    )}
+                    <Link to="/stats" className="ml-auto flex min-h-11 items-center text-sm font-extrabold text-red-soft no-underline hover:text-cream">How points work →</Link>
+                  </div>
+                </Reveal>
+              )}
+              <div className="mt-4 flex flex-wrap gap-4">
                 <Block
                   title="Batting"
                   lead={s.batting.runs}
