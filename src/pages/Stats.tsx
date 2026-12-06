@@ -19,6 +19,7 @@ const BOARDS: Board[] = [
   { title: 'Most runs', get: (p) => p.stats.batting.runs },
   { title: 'Most wickets', get: (p) => p.stats.bowling.wickets },
   { title: 'Most catches', note: 'Includes catches as keeper', get: (p) => p.stats.fielding.catches },
+  { title: 'Most fours', get: (p) => p.stats.batting.fours },
   { title: 'Most sixes', get: (p) => p.stats.batting.sixes },
   { title: 'Best strike rate', note: 'Min. 100 balls faced', get: (p) => p.stats.batting.strikeRate, filter: (p) => p.stats.batting.balls >= 100, decimals: 1 },
   { title: 'Best economy', note: 'Min. 10 overs bowled', get: (p) => p.stats.bowling.economy, filter: (p) => p.stats.bowling.balls >= 60, low: true, decimals: 2 },
@@ -30,7 +31,7 @@ function Leaderboard({ b, players }: { b: Board; players: P[] }) {
     .sort((x, y) => (b.low ? b.get(x)! - b.get(y)! : b.get(y)! - b.get(x)!))
     .slice(0, 5)
   return (
-    <Reveal className="flex-1 basis-[320px]">
+    <Reveal className="min-w-0">
       <section className="h-full rounded-[20px] bg-navy p-5 sm:p-7">
         <h2 className="display text-[30px]">{b.title}</h2>
         <p className="mt-1 text-[13px] text-muted">{b.note ?? 'Every match this season'}</p>
@@ -132,6 +133,7 @@ const COLS: { key: string; label: string; get: (p: P) => number | null; fmt?: (p
   { key: 'hs', label: 'HS', get: (p) => p.stats.batting.highest, fmt: (p) => `${p.stats.batting.highest}${p.stats.batting.highestNotOut ? '*' : ''}` },
   { key: 'avg', label: 'Avg', get: (p) => p.stats.batting.average },
   { key: 'sr', label: 'SR', get: (p) => p.stats.batting.strikeRate },
+  { key: '4s', label: '4s', get: (p) => p.stats.batting.fours },
   { key: '6s', label: '6s', get: (p) => p.stats.batting.sixes },
   { key: 'wk', label: 'Wkts', get: (p) => p.stats.bowling.wickets },
   { key: 'econ', label: 'Econ', get: (p) => p.stats.bowling.economy },
@@ -190,7 +192,7 @@ export default function Stats() {
           ) : (
             <>
             <div className="mt-6"><MvpBoard season={season} /></div>
-            <div className="mt-4 flex flex-wrap gap-4">
+            <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {BOARDS.map((b) => (
                 <Leaderboard key={b.title + season} b={b} players={players} />
               ))}
