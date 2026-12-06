@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { NumberTicker } from '@/components/magicui/number-ticker'
 import { HyperText } from '@/components/magicui/hyper-text'
 import { Top } from '@/components/Layout'
-import { Avatar, Container, ExternalIcon, Loading, Reveal, SectionTitle } from '@/components/ui'
+import { Avatar, Container, ExternalIcon, Loading, Reveal } from '@/components/ui'
 import { useMatches, usePlayerMatches, usePlayers } from '@/lib/data'
 import PlayerInsights from '@/components/PlayerInsights'
 import { Badges, roleLabel } from './Squad'
@@ -73,7 +73,7 @@ export default function PlayerPage() {
     <>
       <Top>
         <Container className="pb-12 pt-6 sm:pb-16 sm:pt-10">
-          <div className="flex max-w-[74%] flex-col gap-6 sm:max-w-[80%] sm:flex-row sm:items-center sm:gap-8">
+          <div className="flex max-w-[74%] flex-col gap-6 sm:max-w-[80%] sm:flex-row sm:items-start sm:gap-8">
             <Avatar name={p.name} photo={p.photo} className="h-[120px] w-[120px] shrink-0 rounded-full bg-navy text-cream ring-4 ring-cream sm:h-[168px] sm:w-[168px]" textClass="text-[56px] sm:text-[76px]" />
             <div className="min-w-0">
               <p className="eyebrow flex items-center gap-3 text-red-dark">
@@ -84,6 +84,12 @@ export default function PlayerPage() {
                 <HyperText as="span" duration={1000} className="whitespace-normal">{p.name}</HyperText>
               </h1>
               <p className="mt-3 text-[16px] font-bold sm:text-lg">{details}</p>
+              {p.bio && (
+                <div className="mt-5 sm:mt-6">
+                  <p className="eyebrow text-red-dark">Scouting report</p>
+                  <p className="mt-2 max-w-[640px] text-[15px] leading-relaxed text-[#2E3F54] sm:text-[18px]">{p.bio}</p>
+                </div>
+              )}
             </div>
           </div>
         </Container>
@@ -170,12 +176,6 @@ export default function PlayerPage() {
             <p className="rounded-[20px] bg-navy p-8 text-mist">No matches yet. Stats show here after {first}'s first game.</p>
           )}
 
-          {p.bio && (
-            <section className="mt-14">
-              <SectionTitle>{`About ${first}`}</SectionTitle>
-              <p className="mt-4 max-w-[640px] text-lg leading-relaxed text-mist">{p.bio}</p>
-            </section>
-          )}
           <Link to="/squad" className="mt-12 inline-flex min-h-11 items-center font-extrabold text-red-soft hover:text-cream">
             ← Back to the squad
           </Link>
