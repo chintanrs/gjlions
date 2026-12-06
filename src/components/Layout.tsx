@@ -2,8 +2,9 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL, useSettings, useSponsors, sponsorLogo, type Sponsor } from '@/lib/data'
 import { asset, cn } from '@/lib/utils'
-import { Container, Headline, InstagramIcon, Stripes } from './ui'
+import { Container, Headline, InstagramIcon, Stripes, fitSize, type Morph } from './ui'
 import { InstallApp } from './InstallApp'
+import { HeroParticles } from './HeroParticles'
 import { BrandReveal } from './BrandReveal'
 
 const NAV = [
@@ -101,13 +102,20 @@ function Header() {
 }
 
 /** Cream hero with the kit stripes, used at the top of every page */
-export function PageHero({ eyebrow, lines, children }: { eyebrow: string; lines: string[]; children?: ReactNode }) {
+export function PageHero({ eyebrow, lines, morph, ratio, intro, children }: { eyebrow: string; lines: string[]; morph?: Morph; ratio?: number; intro?: string; children?: ReactNode }) {
+  const fit = ratio ? fitSize(ratio, [64, 96, 160]) : null
   return (
     <div className="px-0 pb-12 pt-6 sm:pb-16 sm:pt-10">
       <Container>
         <div className="max-w-[74%] sm:max-w-[78%]">
           <p className="eyebrow text-red-dark">{eyebrow}</p>
-          <Headline lines={lines} className="mt-3 text-[64px] tracking-[-0.5px] sm:text-[96px] lg:text-[120px]" />
+          <Headline
+            lines={lines}
+            morph={morph}
+            className={cn('mt-3 tracking-[-0.5px]', fit ? fit.className : 'text-[64px] sm:text-[96px] lg:text-[120px]')}
+            style={fit?.style}
+          />
+          {intro && <p className="mt-4 max-w-[520px] text-[15px] leading-relaxed text-[#2E3F54] sm:mt-6 sm:text-[20px]">{intro}</p>}
           {children}
         </div>
       </Container>
@@ -116,9 +124,10 @@ export function PageHero({ eyebrow, lines, children }: { eyebrow: string; lines:
 }
 
 export function Top({ children }: { children: ReactNode }) {
-  // Same cream height on every page as on the home page (430 / 550 / 625 px)
+  // Same cream height on every page as on the home page (470 / 560 / 720 px)
   return (
-    <section className="relative min-h-[430px] overflow-hidden bg-cream text-navy-deep sm:min-h-[550px] lg:min-h-[625px]">
+    <section className="relative min-h-[470px] overflow-hidden bg-cream text-navy-deep sm:min-h-[560px] lg:min-h-[720px]">
+      <HeroParticles />
       <Stripes />
       <div className="relative">
         <Header />

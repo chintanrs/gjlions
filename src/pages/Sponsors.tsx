@@ -21,7 +21,7 @@ export default function Sponsors() {
   return (
     <>
       <Top>
-        <PageHero eyebrow="Our sponsors" lines={['Powering', 'the pride.']} />
+        <PageHero eyebrow="Our sponsors" lines={['Powering']} morph={{ prefix: 'the', words: ['pride.', 'lions.', 'team.', 'club.', 'dream.', 'season.', 'family.', 'future.', 'journey.'] }} ratio={5.061} intro="The local businesses that back the Lions on and off the field." />
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">

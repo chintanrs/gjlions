@@ -44,7 +44,7 @@ export default function Squad() {
   return (
     <>
       <Top>
-        <PageHero eyebrow="The squad · 2026" lines={['Meet the', 'pride.']} />
+        <PageHero eyebrow="The squad · 2026" lines={['Meet the']} morph={{ words: ['pride.', 'lions.', 'squad.', 'team.', 'family.', 'batters.', 'bowlers.', 'keepers.', 'captains.', 'legends.'] }} ratio={3.83} intro="Batters, bowlers, keepers and all-rounders. One pride." />
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">

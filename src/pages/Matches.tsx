@@ -111,7 +111,7 @@ export default function Matches() {
   return (
     <>
       <Top>
-        <PageHero eyebrow="Fixtures & results" lines={['Every', 'game.']} />
+        <PageHero eyebrow="Fixtures & results" lines={['Every']} morph={{ words: ['game.', 'run.', 'wicket.', 'boundary.', 'catch.', 'over.', 'ball.', 'battle.', 'moment.', 'win.'] }} ratio={4.241} intro="Every ball, every run, every result, all in one place." />
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">

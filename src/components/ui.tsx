@@ -1,26 +1,65 @@
 import { useState, type ReactNode } from 'react'
 import { motion, useReducedMotion } from 'motion/react'
 import { TextAnimate } from '@/components/magicui/text-animate'
+import { MorphingText } from '@/components/magicui/morphing-text'
 import { cn, initials } from '@/lib/utils'
 import { CLAW_NAVY, CLAW_RED, CLAW_VIEWBOX } from './claw-paths'
 
-/** Big page headline: each line comes in word by word (Magic UI Text Animate, blur-in-up). */
-export function Headline({ lines, as = 'h1', className, delay = 0 }: { lines: string[]; as?: 'h1' | 'h2'; className?: string; delay?: number }) {
+export interface Morph { prefix?: string; words: string[] }
+
+/**
+ * Headline sizes that always fit: `ratio` is how wide the widest line is per pixel of font size
+ * (measured in Saira Condensed), so the font shrinks on narrow screens instead of overflowing.
+ */
+export function fitSize(ratio: number, max: [number, number, number]) {
+  return {
+    className: 'text-[length:var(--h0)] sm:text-[length:var(--h1)] lg:text-[length:var(--h2)]',
+    style: {
+      '--h0': `min(${max[0]}px, calc((100vw - 40px) / ${ratio}))`,
+      '--h1': `min(${max[1]}px, calc((78vw - 60px) / ${ratio}))`,
+      '--h2': `min(${max[2]}px, calc((70vw - 140px) / ${ratio}))`,
+    } as React.CSSProperties,
+  }
+}
+
+/** Big page headline: each line comes in word by word (Magic UI Text Animate, blur-in-up).
+ *  With `morph`, the last line's last word keeps morphing through `morph.words` (Magic UI Morphing Text). */
+export function Headline({ lines, as = 'h1', className, style, delay = 0, morph }: { lines: string[]; as?: 'h1' | 'h2'; className?: string; style?: React.CSSProperties; delay?: number; morph?: Morph }) {
   const Tag = as
   const reduce = useReducedMotion()
+  const morphLine = morph ? `${morph.prefix ? morph.prefix + ' ' : ''}${morph.words[0]}` : null
+  const label = [...lines, ...(morphLine ? [morphLine] : [])].join(' ')
+  const last = morph && (
+    <span className="block whitespace-nowrap">
+      {morph.prefix ? morph.prefix + ' ' : ''}
+      <MorphingText words={morph.words} delay={1400 + delay * 1000} />
+    </span>
+  )
   if (reduce)
     return (
-      <Tag className={cn('display', className)}>
-        {lines.map((l, i) => <span key={i} className="block">{l}</span>)}
+      <Tag className={cn('display', className)} style={style} aria-label={label}>
+        {lines.map((l, i) => <span key={i} className="block" aria-hidden="true">{l}</span>)}
+        {morphLine && <span className="block" aria-hidden="true">{morphLine}</span>}
       </Tag>
     )
   return (
-    <Tag className={cn('display', className)} aria-label={lines.join(' ')}>
+    <Tag className={cn('display', className)} style={style} aria-label={label}>
       {lines.map((l, i) => (
         <TextAnimate key={l + i} as="span" by="word" animation="blurInUp" once accessible={false} delay={delay + i * 0.18} duration={0.5} className="block">
           {l}
         </TextAnimate>
       ))}
+      {last && (
+        <motion.span
+          className="block"
+          aria-hidden="true"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: delay + lines.length * 0.18, duration: 0.5, ease: 'easeOut' }}
+        >
+          {last}
+        </motion.span>
+      )}
     </Tag>
   )
 }

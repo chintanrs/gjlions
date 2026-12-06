@@ -53,7 +53,7 @@ export default function Join() {
   return (
     <>
       <Top>
-        <PageHero eyebrow="Join us" lines={['Join the', 'pride.']} />
+        <PageHero eyebrow="Join us" lines={['Join the']} morph={{ words: ['pride.', 'lions.', 'team.', 'family.', 'squad.', 'club.', 'journey.', 'battle.', 'roar.'] }} ratio={3.501} intro="New to the club or a seasoned player, there’s a place for you here." />
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">

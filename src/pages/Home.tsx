@@ -2,7 +2,9 @@ import { Link } from 'react-router-dom'
 import { NumberTicker } from '@/components/magicui/number-ticker'
 import { HyperText } from '@/components/magicui/hyper-text'
 import { Top } from '@/components/Layout'
-import { ArrowIcon, Avatar, Container, Headline, Reveal, SectionTitle } from '@/components/ui'
+import { ArrowIcon, Avatar, Container, Headline, Reveal, SectionTitle, fitSize } from '@/components/ui'
+
+const HOME_FIT = fitSize(5.095, [50, 84, 149])
 import { fmtDate, useFixtures, useMatches, usePlayers, type Player } from '@/lib/data'
 import { ResultCard } from './Matches'
 import { usePotm } from '@/lib/usePotm'
@@ -50,8 +52,14 @@ export default function Home() {
         <Container className="pb-14 pt-4 sm:pb-20 sm:pt-10">
           <div className="max-w-[74%] sm:max-w-[80%]">
             <p className="eyebrow text-red-dark">Built on passion. United by cricket.</p>
-            <Headline lines={['One club.', 'One pride.', 'One game.']} className="mt-3 text-[50px] tracking-[-0.5px] sm:text-[84px] lg:text-[108px]" />
-            <p className="mt-6 text-[17px] font-extrabold uppercase tracking-[0.12em] sm:text-[19px]">GJ Lions Cricket Club · EST. 2026</p>
+            <Headline
+              lines={['One club.', 'One pride.']}
+              morph={{ prefix: 'One', words: ['game.', 'team.', 'family.', 'roar.', 'dream.', 'spirit.', 'heart.', 'goal.', 'mission.', 'legacy.'] }}
+              className={`mt-3 tracking-[-0.5px] ${HOME_FIT.className}`}
+              style={HOME_FIT.style}
+            />
+            <p className="mt-4 max-w-[520px] text-[15px] leading-relaxed text-[#2E3F54] sm:mt-6 sm:text-[20px]">A club built by friends, for everyone who loves the game.</p>
+            <p className="mt-4 text-[13px] font-extrabold uppercase tracking-[0.12em] sm:mt-5 sm:text-[19px]">GJ Lions Cricket Club · EST. 2026</p>
           </div>
         </Container>
       </Top>

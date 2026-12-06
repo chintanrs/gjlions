@@ -258,7 +258,7 @@ export default function PlayerInsights({ pm, matches, first, catches }: { pm: Pl
 
       <div className="flex flex-wrap gap-4">
         {out.total > 0 && (
-          <Card title="How they got out" note={`${out.total} dismissals${out.notOut ? ` · not out ${out.notOut} time${out.notOut > 1 ? 's' : ''}` : ''}`}>
+          <Card title="How you got out" note={`${out.total} dismissals${out.notOut ? ` · not out ${out.notOut} time${out.notOut > 1 ? 's' : ''}` : ''}`}>
             <HBars rows={out.rows.map((r) => ({ label: r.label, value: r.value }))} />
           </Card>
         )}

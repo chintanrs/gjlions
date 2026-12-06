@@ -174,7 +174,7 @@ export default function Stats() {
   return (
     <>
       <Top>
-        <PageHero eyebrow={seasons.length ? seasonLabel(season) : 'The season'} lines={['The', 'numbers.']} />
+        <PageHero eyebrow={seasons.length ? seasonLabel(season) : 'The season'} lines={['The']} morph={{ words: ['numbers.', 'runs.', 'wickets.', 'fours.', 'sixes.', 'catches.', 'leaders.', 'records.', 'MVPs.', 'story.'] }} ratio={3.9} intro="The runs, the wickets and the moments that made the season." />
       </Top>
       <main id="main">
         <Container className="pt-10 sm:pt-14">

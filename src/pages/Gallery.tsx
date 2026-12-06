@@ -96,7 +96,7 @@ export default function Gallery() {
   return (
     <>
       <Top>
-        <PageHero eyebrow="Gallery" lines={['From the', 'field.']} />
+        <PageHero eyebrow="Gallery" lines={['From the']} morph={{ words: ['field.', 'pitch.', 'crease.', 'boundary.', 'dugout.', 'nets.', 'huddle.', 'stands.', 'celebrations.'] }} ratio={5.569} intro="Matchday moments, from the first ball to the celebrations." />
       </Top>
       <main id="main">
         <Container className="flex flex-col gap-16 pt-10 sm:pt-14">
